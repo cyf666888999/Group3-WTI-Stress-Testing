@@ -1,0 +1,22 @@
+{
+  "seed": 2026,
+  "M": 10000,
+  "N_train": 4604,
+  "train_min": -0.214720478585101,
+  "train_max": 0.1641370334046522,
+  "crisis_n_returns": 83,
+  "crisis_n_outside_train_range": 13,
+  "crisis_acf1_sq_realised": 0.045661260234478196,
+  "hs_sim_acf1_sq_mean_H20": -0.0516194979343112,
+  "crps_2021_2025_H20": 0.012345303844800943,
+  "n_windows": {
+    "crisis_H20": 45,
+    "robust_H20": 1229,
+    "crisis_H10": 65,
+    "robust_H10": 1239,
+    "crisis_H5": 75,
+    "robust_H5": 1244
+  },
+  "hs_theory_var_R20": 0.012332854175838145,
+  "hs_sim_var_R20": 0.012232312271749273
+}

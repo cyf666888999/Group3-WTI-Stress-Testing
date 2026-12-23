@@ -1,0 +1,13 @@
+﻿Period,H,p,Windows,Lower tail,Upper tail,Both tails
+Crisis window,20,0.01,45,fail,fail,fail
+Crisis window,20,0.05,45,fail,fail,fail
+2021-2025,20,0.01,1229,pass,fail,fail
+2021-2025,20,0.05,1229,fail,fail,fail
+Crisis window,10,0.01,65,fail,fail,fail
+Crisis window,10,0.05,65,fail,fail,fail
+2021-2025,10,0.01,1239,fail,fail,fail
+2021-2025,10,0.05,1239,fail,fail,fail
+Crisis window,5,0.01,75,fail,fail,fail
+Crisis window,5,0.05,75,fail,fail,fail
+2021-2025,5,0.01,1244,fail,fail,fail
+2021-2025,5,0.05,1244,fail,fail,fail

@@ -1,0 +1,9 @@
+period,statistic,tail,realised extreme s_k,u_k,"within [0.01, 0.99]"
+crisis,R_H,lower,-1.1993,0.0,no
+crisis,MDD,lower,1.2097,1.0,no
+crisis,R_H,upper,1.2879,1.0,no
+crisis,MRU,upper,1.2879,1.0,no
+robust,R_H,lower,-0.2506,0.014,yes
+robust,MDD,lower,0.2651,0.9781,yes
+robust,R_H,upper,0.3038,0.9972,no
+robust,MRU,upper,0.3251,0.9963,no

@@ -1,0 +1,7 @@
+﻿Variant,Windows,Realised min R_20,Realised max R_20,u_k,Result,Mean turbulent spell (days)
+Baseline (2 Mar-30 Jun 2020),45,-1.199,1.288,0.00 / 1.00 / 1.00 / 1.00,fail,14.5
+Crisis window ends 29 May,23,-1.199,1.288,0.00 / 1.00 / 1.00 / 1.00,fail,14.5
+22 April 2020 return excluded,44,-1.199,1.048,0.00 / 1.00 / 1.00 / 1.00,fail,14.5
+Window w = 10,45,-1.199,1.288,0.00 / 1.00 / 1.00 / 1.00,fail,10.0
+Window w = 60,45,-1.199,1.288,0.00 / 1.00 / 1.00 / 1.00,fail,63.6
+Tercile cut-offs,45,-1.199,1.288,0.00 / 1.00 / 1.00 / 1.00,fail,16.6
