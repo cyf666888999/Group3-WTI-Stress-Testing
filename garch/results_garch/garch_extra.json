@@ -1,0 +1,58 @@
+{
+  "seed": 2026,
+  "M": 10000,
+  "N_train": 4604,
+  "params": {
+    "mu": 0.0007243696666072222,
+    "omega": 3.42168125959454e-06,
+    "alpha": 0.053184471614293655,
+    "beta": 0.9418757470917255,
+    "nu": 6.425873537415939
+  },
+  "std_err": {
+    "mu": 0.0002746893193671285,
+    "omega": 1.1827664564533394e-06,
+    "alpha": 0.008067134842092583,
+    "beta": 0.008605119657379345,
+    "nu": 0.6152280990118797
+  },
+  "persistence_alpha_plus_beta": 0.9950602187060191,
+  "half_life_days": 139.97254710236012,
+  "uncond_daily_vol": 0.0263187897680948,
+  "train_daily_vol": 0.024832291654052135,
+  "loglik": -10030.06881878232,
+  "aic": 20070.13763756464,
+  "bic": 20102.31104141385,
+  "residual_diagnostics": {
+    "ljungbox_z_lag10_p": 0.8943236114402422,
+    "ljungbox_z2_lag10_p": 0.35509783451846966,
+    "ks_t_p": 0.18131808511824066,
+    "sign_bias_slope": 0.19907275391740678,
+    "sign_bias_p": 0.003098469974482463,
+    "std_resid_skew": -0.3310246105283163,
+    "std_resid_excess_kurt": 3.0554383889633794
+  },
+  "train_min": -0.214720478585101,
+  "train_max": 0.1641370334046522,
+  "crisis_n_returns": 83,
+  "crisis_n_outside_train_range": 13,
+  "sim_share_days_below_train_min_H20": 2.5e-05,
+  "sim_share_days_above_train_max_H20": 0.00011,
+  "theory_var_R20": 0.01385357389714343,
+  "sim_var_R20": 0.01371993611297451,
+  "hs_var_R20": 0.012332854175838145,
+  "sim_VaR01_lower_R20": 0.26927958706404487,
+  "sim_VaR01_upper_R20": 0.3092592678550951,
+  "garch_sim_acf1_sq_mean_H20": -0.04552365575013989,
+  "crisis_acf1_sq_realised": 0.045661260234478196,
+  "crps_garch_2021_2025": 0.012397545946993339,
+  "crps_hs_2021_2025": 0.012345303844800943,
+  "n_windows": {
+    "crisis_H20": 45,
+    "robust_H20": 1229,
+    "crisis_H10": 65,
+    "robust_H10": 1239,
+    "crisis_H5": 75,
+    "robust_H5": 1244
+  }
+}

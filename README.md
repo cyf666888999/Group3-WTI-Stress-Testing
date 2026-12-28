@@ -87,10 +87,12 @@ Then follow the README in each folder:
 |---|---|---|
 | HS | `cd hs`, `pip install -r requirements.txt`, then the four commands in [`hs/README.md`](hs/README.md) | a few seconds |
 | Markov chain | `cd markov_chain`, `pip install -r requirements.txt`, then run the notebook (see [`markov_chain/README.md`](markov_chain/README.md)) | about 10 seconds |
-| GARCH(1,1) | see [`garch/README.md`](garch/README.md) | *to be added* |
+| GARCH(1,1) | `cd garch`, `pip install -r requirements.txt`, then `python garch_benchmark.py` (see [`garch/README.md`](garch/README.md)) | under one minute |
 | Tail-GAN | see [`tail_gan/README.md`](tail_gan/README.md) | *to be added* |
 
-A combined `requirements.txt` at the top level lists every library used by any folder.
+The folders were run with slightly different library versions, so the safest way is to install each folder's own
+`requirements.txt` in a separate virtual environment. The top-level `requirements.txt` lists every library used by
+any folder, without fixed versions.
 
 ## Where each table and figure comes from
 

@@ -1,0 +1,937 @@
+period,H,p,statistic,tail,realised_extreme,extreme_type,u_k,share_equal,sim_median,in_band,criterion,variant
+crisis,20,0.01,R_H,lower,-1.1992809637719102,min,0.0,0.0,0.013262438060589148,False,True,V0  GARCH-t (benchmark)
+crisis,20,0.01,MDD,lower,1.2097010474210221,max,1.0,0.0,0.09268333048598,False,True,V0  GARCH-t (benchmark)
+crisis,20,0.01,R_H,upper,1.2878929887458925,max,1.0,0.0,0.013262438060589148,False,True,V0  GARCH-t (benchmark)
+crisis,20,0.01,MRU,upper,1.2878929887458925,max,1.0,0.0,0.10457379212396078,False,True,V0  GARCH-t (benchmark)
+crisis,20,0.01,min_daily,lower,-0.2813820758453232,min,0.0002,0.0,-0.044657025576486487,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.045698341976795134,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.01,n_lower_q,lower,11.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.01,run_lower_q,lower,3.0,max,1.0,0.0002,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.01,n_upper_q,upper,9.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.01,run_upper_q,upper,3.0,max,1.0,0.0003,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.01,n_below_hist_min,lower,4.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.01,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.01,acf1_sq,vol,0.3019710661879472,max,0.9408,0.0,-0.07711468360043669,True,False,V0  GARCH-t (benchmark)
+crisis,20,0.05,R_H,lower,-1.1992809637719102,min,0.0,0.0,0.013262438060589148,False,True,V0  GARCH-t (benchmark)
+crisis,20,0.05,MDD,lower,1.2097010474210221,max,1.0,0.0,0.09268333048598,False,True,V0  GARCH-t (benchmark)
+crisis,20,0.05,R_H,upper,1.2878929887458925,max,1.0,0.0,0.013262438060589148,False,True,V0  GARCH-t (benchmark)
+crisis,20,0.05,MRU,upper,1.2878929887458925,max,1.0,0.0,0.10457379212396078,False,True,V0  GARCH-t (benchmark)
+crisis,20,0.05,min_daily,lower,-0.2813820758453232,min,0.0002,0.0,-0.044657025576486487,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.045698341976795134,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.05,n_lower_q,lower,12.0,max,1.0,0.0,1.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.05,run_lower_q,lower,3.0,max,0.9995,0.007,1.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.05,n_upper_q,upper,12.0,max,1.0,0.0,1.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.05,run_upper_q,upper,3.0,max,0.9986,0.0123,1.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.05,n_below_hist_min,lower,4.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.05,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.05,acf1_sq,vol,0.3019710661879472,max,0.9408,0.0,-0.07711468360043669,True,False,V0  GARCH-t (benchmark)
+crisis,10,0.01,R_H,lower,-0.8260069609847254,min,0.0,0.0,0.006410184350876686,False,True,V0  GARCH-t (benchmark)
+crisis,10,0.01,MDD,lower,0.8260069609847254,max,1.0,0.0,0.059677659611276405,False,True,V0  GARCH-t (benchmark)
+crisis,10,0.01,R_H,upper,1.0139448617962232,max,1.0,0.0,0.006410184350876686,False,True,V0  GARCH-t (benchmark)
+crisis,10,0.01,MRU,upper,1.0139448617962232,max,1.0,0.0,0.0654182027275954,False,True,V0  GARCH-t (benchmark)
+crisis,10,0.01,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.03550040153143133,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.03702882990372019,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.01,n_lower_q,lower,7.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.01,run_lower_q,lower,3.0,max,1.0,0.0001,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.01,n_upper_q,upper,5.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.01,run_upper_q,upper,3.0,max,1.0,0.0001,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.01,n_below_hist_min,lower,3.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.01,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.01,acf1_sq,vol,0.4738888716474202,max,0.9678,0.0,-0.14431419714188737,True,False,V0  GARCH-t (benchmark)
+crisis,10,0.05,R_H,lower,-0.8260069609847254,min,0.0,0.0,0.006410184350876686,False,True,V0  GARCH-t (benchmark)
+crisis,10,0.05,MDD,lower,0.8260069609847254,max,1.0,0.0,0.059677659611276405,False,True,V0  GARCH-t (benchmark)
+crisis,10,0.05,R_H,upper,1.0139448617962232,max,1.0,0.0,0.006410184350876686,False,True,V0  GARCH-t (benchmark)
+crisis,10,0.05,MRU,upper,1.0139448617962232,max,1.0,0.0,0.0654182027275954,False,True,V0  GARCH-t (benchmark)
+crisis,10,0.05,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.03550040153143133,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.03702882990372019,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.05,n_lower_q,lower,7.0,max,1.0,0.0001,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.05,run_lower_q,lower,3.0,max,0.9996,0.0038,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.05,n_upper_q,upper,7.0,max,1.0,0.0,1.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.05,run_upper_q,upper,3.0,max,0.9992,0.0047,1.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.05,n_below_hist_min,lower,3.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.05,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,10,0.05,acf1_sq,vol,0.4738888716474202,max,0.9678,0.0,-0.14431419714188737,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.01,R_H,lower,-0.5035652886492158,min,0.0,0.0,0.004080064699977873,False,True,V0  GARCH-t (benchmark)
+crisis,5,0.01,MDD,lower,0.5035652886492158,max,1.0,0.0,0.03509202935643296,False,True,V0  GARCH-t (benchmark)
+crisis,5,0.01,R_H,upper,0.6834226306679503,max,1.0,0.0,0.004080064699977873,False,True,V0  GARCH-t (benchmark)
+crisis,5,0.01,MRU,upper,0.6988049042798042,max,1.0,0.0,0.03830866345772982,False,True,V0  GARCH-t (benchmark)
+crisis,5,0.01,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.026034215864663042,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.02744956922128665,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.01,n_lower_q,lower,4.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.01,run_lower_q,lower,3.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.01,n_upper_q,upper,4.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.01,run_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.01,n_below_hist_min,lower,2.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.01,n_above_hist_max,upper,3.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.01,acf1_sq,vol,0.992008377163739,max,0.9977,0.0,-0.3143015793849833,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.05,R_H,lower,-0.5035652886492158,min,0.0,0.0,0.004080064699977873,False,True,V0  GARCH-t (benchmark)
+crisis,5,0.05,MDD,lower,0.5035652886492158,max,1.0,0.0,0.03509202935643296,False,True,V0  GARCH-t (benchmark)
+crisis,5,0.05,R_H,upper,0.6834226306679503,max,1.0,0.0,0.004080064699977873,False,True,V0  GARCH-t (benchmark)
+crisis,5,0.05,MRU,upper,0.6988049042798042,max,1.0,0.0,0.03830866345772982,False,True,V0  GARCH-t (benchmark)
+crisis,5,0.05,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.026034215864663042,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.02744956922128665,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.05,n_lower_q,lower,4.0,max,1.0,0.0002,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.05,run_lower_q,lower,3.0,max,0.9999,0.0013,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.05,n_upper_q,upper,4.0,max,1.0,0.0002,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.05,run_upper_q,upper,3.0,max,1.0,0.0022,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.05,n_below_hist_min,lower,2.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.05,n_above_hist_max,upper,3.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+crisis,5,0.05,acf1_sq,vol,0.992008377163739,max,0.9977,0.0,-0.3143015793849833,False,False,V0  GARCH-t (benchmark)
+robust,20,0.01,R_H,lower,-0.2506350342742042,min,0.0134,0.0,0.013262438060589148,True,True,V0  GARCH-t (benchmark)
+robust,20,0.01,MDD,lower,0.2650774208828921,max,0.9745,0.0,0.09268333048598,True,True,V0  GARCH-t (benchmark)
+robust,20,0.01,R_H,upper,0.3037711248013143,max,0.9893,0.0,0.013262438060589148,True,True,V0  GARCH-t (benchmark)
+robust,20,0.01,MRU,upper,0.32514869029195814,max,0.9854,0.0,0.10457379212396078,True,True,V0  GARCH-t (benchmark)
+robust,20,0.01,min_daily,lower,-0.1277708753009948,min,0.0095,0.0,-0.044657025576486487,False,False,V0  GARCH-t (benchmark)
+robust,20,0.01,max_daily,upper,0.0821409872876361,max,0.916,0.0,0.045698341976795134,True,False,V0  GARCH-t (benchmark)
+robust,20,0.01,n_lower_q,lower,4.0,max,0.9996,0.0012,0.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.01,run_lower_q,lower,2.0,max,0.9998,0.0051,0.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.01,n_upper_q,upper,5.0,max,1.0,0.0006,0.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.01,run_upper_q,upper,2.0,max,0.9997,0.0067,0.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.01,n_below_hist_min,lower,0.0,max,0.9995,0.9995,0.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.01,n_above_hist_max,upper,0.0,max,0.9979,0.9979,0.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.01,acf1_sq,vol,0.8260240057709594,max,0.9998,0.0,-0.07711468360043669,False,False,V0  GARCH-t (benchmark)
+robust,20,0.05,R_H,lower,-0.2506350342742042,min,0.0134,0.0,0.013262438060589148,False,True,V0  GARCH-t (benchmark)
+robust,20,0.05,MDD,lower,0.2650774208828921,max,0.9745,0.0,0.09268333048598,False,True,V0  GARCH-t (benchmark)
+robust,20,0.05,R_H,upper,0.3037711248013143,max,0.9893,0.0,0.013262438060589148,False,True,V0  GARCH-t (benchmark)
+robust,20,0.05,MRU,upper,0.32514869029195814,max,0.9854,0.0,0.10457379212396078,False,True,V0  GARCH-t (benchmark)
+robust,20,0.05,min_daily,lower,-0.1277708753009948,min,0.0095,0.0,-0.044657025576486487,False,False,V0  GARCH-t (benchmark)
+robust,20,0.05,max_daily,upper,0.0821409872876361,max,0.916,0.0,0.045698341976795134,True,False,V0  GARCH-t (benchmark)
+robust,20,0.05,n_lower_q,lower,5.0,max,0.9945,0.0126,1.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.05,run_lower_q,lower,2.0,max,0.9925,0.0655,1.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.05,n_upper_q,upper,6.0,max,0.9963,0.0059,1.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.05,run_upper_q,upper,3.0,max,0.9986,0.0123,1.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.05,n_below_hist_min,lower,0.0,max,0.9995,0.9995,0.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.05,n_above_hist_max,upper,0.0,max,0.9979,0.9979,0.0,False,False,V0  GARCH-t (benchmark)
+robust,20,0.05,acf1_sq,vol,0.8260240057709594,max,0.9998,0.0,-0.07711468360043669,False,False,V0  GARCH-t (benchmark)
+robust,10,0.01,R_H,lower,-0.21146189372862387,min,0.0071,0.0,0.006410184350876686,False,True,V0  GARCH-t (benchmark)
+robust,10,0.01,MDD,lower,0.2650774208828921,max,0.9953,0.0,0.059677659611276405,False,True,V0  GARCH-t (benchmark)
+robust,10,0.01,R_H,upper,0.294390602263771,max,0.9988,0.0,0.006410184350876686,False,True,V0  GARCH-t (benchmark)
+robust,10,0.01,MRU,upper,0.29906986429748583,max,0.9982,0.0,0.0654182027275954,False,True,V0  GARCH-t (benchmark)
+robust,10,0.01,min_daily,lower,-0.1277708753009948,min,0.005,0.0,-0.03550040153143133,False,False,V0  GARCH-t (benchmark)
+robust,10,0.01,max_daily,upper,0.0821409872876361,max,0.9574,0.0,0.03702882990372019,True,False,V0  GARCH-t (benchmark)
+robust,10,0.01,n_lower_q,lower,2.0,max,0.9987,0.0073,0.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.01,run_lower_q,lower,2.0,max,0.9999,0.0018,0.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.01,n_upper_q,upper,3.0,max,1.0,0.0009,0.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.01,run_upper_q,upper,2.0,max,0.9999,0.0027,0.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.01,n_below_hist_min,lower,0.0,max,0.9999,0.9999,0.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.01,n_above_hist_max,upper,0.0,max,0.9992,0.9992,0.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.01,acf1_sq,vol,0.8589054900890769,max,0.9982,0.0,-0.14431419714188737,False,False,V0  GARCH-t (benchmark)
+robust,10,0.05,R_H,lower,-0.21146189372862387,min,0.0071,0.0,0.006410184350876686,False,True,V0  GARCH-t (benchmark)
+robust,10,0.05,MDD,lower,0.2650774208828921,max,0.9953,0.0,0.059677659611276405,False,True,V0  GARCH-t (benchmark)
+robust,10,0.05,R_H,upper,0.294390602263771,max,0.9988,0.0,0.006410184350876686,False,True,V0  GARCH-t (benchmark)
+robust,10,0.05,MRU,upper,0.29906986429748583,max,0.9982,0.0,0.0654182027275954,False,True,V0  GARCH-t (benchmark)
+robust,10,0.05,min_daily,lower,-0.1277708753009948,min,0.005,0.0,-0.03550040153143133,False,False,V0  GARCH-t (benchmark)
+robust,10,0.05,max_daily,upper,0.0821409872876361,max,0.9574,0.0,0.03702882990372019,False,False,V0  GARCH-t (benchmark)
+robust,10,0.05,n_lower_q,lower,3.0,max,0.9945,0.0236,0.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.05,run_lower_q,lower,2.0,max,0.9958,0.0327,0.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.05,n_upper_q,upper,4.0,max,0.9989,0.0072,1.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.05,run_upper_q,upper,3.0,max,0.9992,0.0047,1.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.05,n_below_hist_min,lower,0.0,max,0.9999,0.9999,0.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.05,n_above_hist_max,upper,0.0,max,0.9992,0.9992,0.0,False,False,V0  GARCH-t (benchmark)
+robust,10,0.05,acf1_sq,vol,0.8589054900890769,max,0.9982,0.0,-0.14431419714188737,False,False,V0  GARCH-t (benchmark)
+robust,5,0.01,R_H,lower,-0.24866046828643906,min,0.0005,0.0,0.004080064699977873,False,True,V0  GARCH-t (benchmark)
+robust,5,0.01,MDD,lower,0.24866046828643906,max,0.9994,0.0,0.03509202935643296,False,True,V0  GARCH-t (benchmark)
+robust,5,0.01,R_H,upper,0.2333012112512075,max,0.9994,0.0,0.004080064699977873,False,True,V0  GARCH-t (benchmark)
+robust,5,0.01,MRU,upper,0.2333012112512075,max,0.9992,0.0,0.03830866345772982,False,True,V0  GARCH-t (benchmark)
+robust,5,0.01,min_daily,lower,-0.1277708753009948,min,0.0027,0.0,-0.026034215864663042,False,False,V0  GARCH-t (benchmark)
+robust,5,0.01,max_daily,upper,0.0821409872876361,max,0.9792,0.0,0.02744956922128665,True,False,V0  GARCH-t (benchmark)
+robust,5,0.01,n_lower_q,lower,2.0,max,1.0,0.0019,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.01,run_lower_q,lower,2.0,max,1.0,0.0009,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.01,n_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.01,run_upper_q,upper,2.0,max,1.0,0.0011,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.01,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.01,n_above_hist_max,upper,0.0,max,0.9995,0.9995,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.01,acf1_sq,vol,0.9974578405579096,max,0.999,0.0,-0.3143015793849833,False,False,V0  GARCH-t (benchmark)
+robust,5,0.05,R_H,lower,-0.24866046828643906,min,0.0005,0.0,0.004080064699977873,False,True,V0  GARCH-t (benchmark)
+robust,5,0.05,MDD,lower,0.24866046828643906,max,0.9994,0.0,0.03509202935643296,False,True,V0  GARCH-t (benchmark)
+robust,5,0.05,R_H,upper,0.2333012112512075,max,0.9994,0.0,0.004080064699977873,False,True,V0  GARCH-t (benchmark)
+robust,5,0.05,MRU,upper,0.2333012112512075,max,0.9992,0.0,0.03830866345772982,False,True,V0  GARCH-t (benchmark)
+robust,5,0.05,min_daily,lower,-0.1277708753009948,min,0.0027,0.0,-0.026034215864663042,False,False,V0  GARCH-t (benchmark)
+robust,5,0.05,max_daily,upper,0.0821409872876361,max,0.9792,0.0,0.02744956922128665,False,False,V0  GARCH-t (benchmark)
+robust,5,0.05,n_lower_q,lower,3.0,max,0.9998,0.0034,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.05,run_lower_q,lower,2.0,max,0.9986,0.0139,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.05,n_upper_q,upper,4.0,max,1.0,0.0002,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.05,run_upper_q,upper,3.0,max,1.0,0.0022,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.05,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.05,n_above_hist_max,upper,0.0,max,0.9995,0.9995,0.0,False,False,V0  GARCH-t (benchmark)
+robust,5,0.05,acf1_sq,vol,0.9974578405579096,max,0.999,0.0,-0.3143015793849833,False,False,V0  GARCH-t (benchmark)
+crisis,20,0.01,R_H,lower,-1.1992809637719102,min,0.0,0.0,0.009728586005849717,False,True,V1  GARCH-Normal
+crisis,20,0.01,MDD,lower,1.2097010474210221,max,1.0,0.0,0.11154676360052293,False,True,V1  GARCH-Normal
+crisis,20,0.01,R_H,upper,1.2878929887458925,max,1.0,0.0,0.009728586005849717,False,True,V1  GARCH-Normal
+crisis,20,0.01,MRU,upper,1.2878929887458925,max,1.0,0.0,0.12007074664296771,False,True,V1  GARCH-Normal
+crisis,20,0.01,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.051248784450900225,False,False,V1  GARCH-Normal
+crisis,20,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.052047322922157434,False,False,V1  GARCH-Normal
+crisis,20,0.01,n_lower_q,lower,11.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,20,0.01,run_lower_q,lower,3.0,max,1.0,0.0002,0.0,False,False,V1  GARCH-Normal
+crisis,20,0.01,n_upper_q,upper,9.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,20,0.01,run_upper_q,upper,3.0,max,1.0,0.0006,0.0,False,False,V1  GARCH-Normal
+crisis,20,0.01,n_below_hist_min,lower,4.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,20,0.01,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,20,0.01,acf1_sq,vol,0.3019710661879472,max,0.9401,0.0,-0.07194244083525625,True,False,V1  GARCH-Normal
+crisis,20,0.05,R_H,lower,-1.1992809637719102,min,0.0,0.0,0.009728586005849717,False,True,V1  GARCH-Normal
+crisis,20,0.05,MDD,lower,1.2097010474210221,max,1.0,0.0,0.11154676360052293,False,True,V1  GARCH-Normal
+crisis,20,0.05,R_H,upper,1.2878929887458925,max,1.0,0.0,0.009728586005849717,False,True,V1  GARCH-Normal
+crisis,20,0.05,MRU,upper,1.2878929887458925,max,1.0,0.0,0.12007074664296771,False,True,V1  GARCH-Normal
+crisis,20,0.05,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.051248784450900225,False,False,V1  GARCH-Normal
+crisis,20,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.052047322922157434,False,False,V1  GARCH-Normal
+crisis,20,0.05,n_lower_q,lower,12.0,max,1.0,0.0,2.0,False,False,V1  GARCH-Normal
+crisis,20,0.05,run_lower_q,lower,3.0,max,0.9973,0.0163,1.0,False,False,V1  GARCH-Normal
+crisis,20,0.05,n_upper_q,upper,12.0,max,1.0,0.0,2.0,False,False,V1  GARCH-Normal
+crisis,20,0.05,run_upper_q,upper,3.0,max,0.9949,0.0274,1.0,False,False,V1  GARCH-Normal
+crisis,20,0.05,n_below_hist_min,lower,4.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,20,0.05,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,20,0.05,acf1_sq,vol,0.3019710661879472,max,0.9401,0.0,-0.07194244083525625,True,False,V1  GARCH-Normal
+crisis,10,0.01,R_H,lower,-0.8260069609847254,min,0.0,0.0,0.0050678284849387184,False,True,V1  GARCH-Normal
+crisis,10,0.01,MDD,lower,0.8260069609847254,max,1.0,0.0,0.07231091579305576,False,True,V1  GARCH-Normal
+crisis,10,0.01,R_H,upper,1.0139448617962232,max,1.0,0.0,0.0050678284849387184,False,True,V1  GARCH-Normal
+crisis,10,0.01,MRU,upper,1.0139448617962232,max,1.0,0.0,0.07627433460875686,False,True,V1  GARCH-Normal
+crisis,10,0.01,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.042374164857842615,False,False,V1  GARCH-Normal
+crisis,10,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.04415076992089994,False,False,V1  GARCH-Normal
+crisis,10,0.01,n_lower_q,lower,7.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,10,0.01,run_lower_q,lower,3.0,max,1.0,0.0001,0.0,False,False,V1  GARCH-Normal
+crisis,10,0.01,n_upper_q,upper,5.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,10,0.01,run_upper_q,upper,3.0,max,0.9999,0.0003,0.0,False,False,V1  GARCH-Normal
+crisis,10,0.01,n_below_hist_min,lower,3.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,10,0.01,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,10,0.01,acf1_sq,vol,0.4738888716474202,max,0.9665,0.0,-0.14827068109386032,True,False,V1  GARCH-Normal
+crisis,10,0.05,R_H,lower,-0.8260069609847254,min,0.0,0.0,0.0050678284849387184,False,True,V1  GARCH-Normal
+crisis,10,0.05,MDD,lower,0.8260069609847254,max,1.0,0.0,0.07231091579305576,False,True,V1  GARCH-Normal
+crisis,10,0.05,R_H,upper,1.0139448617962232,max,1.0,0.0,0.0050678284849387184,False,True,V1  GARCH-Normal
+crisis,10,0.05,MRU,upper,1.0139448617962232,max,1.0,0.0,0.07627433460875686,False,True,V1  GARCH-Normal
+crisis,10,0.05,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.042374164857842615,False,False,V1  GARCH-Normal
+crisis,10,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.04415076992089994,False,False,V1  GARCH-Normal
+crisis,10,0.05,n_lower_q,lower,7.0,max,1.0,0.0,1.0,False,False,V1  GARCH-Normal
+crisis,10,0.05,run_lower_q,lower,3.0,max,0.9997,0.0069,1.0,False,False,V1  GARCH-Normal
+crisis,10,0.05,n_upper_q,upper,7.0,max,1.0,0.0001,1.0,False,False,V1  GARCH-Normal
+crisis,10,0.05,run_upper_q,upper,3.0,max,0.998,0.0137,1.0,False,False,V1  GARCH-Normal
+crisis,10,0.05,n_below_hist_min,lower,3.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,10,0.05,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,10,0.05,acf1_sq,vol,0.4738888716474202,max,0.9665,0.0,-0.14827068109386032,False,False,V1  GARCH-Normal
+crisis,5,0.01,R_H,lower,-0.5035652886492158,min,0.0,0.0,0.003036859620787571,False,True,V1  GARCH-Normal
+crisis,5,0.01,MDD,lower,0.5035652886492158,max,1.0,0.0,0.04368122481555995,False,True,V1  GARCH-Normal
+crisis,5,0.01,R_H,upper,0.6834226306679503,max,1.0,0.0,0.003036859620787571,False,True,V1  GARCH-Normal
+crisis,5,0.01,MRU,upper,0.6988049042798042,max,1.0,0.0,0.046677573042682934,False,True,V1  GARCH-Normal
+crisis,5,0.01,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.03217729839436918,False,False,V1  GARCH-Normal
+crisis,5,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.03339688607690258,False,False,V1  GARCH-Normal
+crisis,5,0.01,n_lower_q,lower,4.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.01,run_lower_q,lower,3.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.01,n_upper_q,upper,4.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.01,run_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.01,n_below_hist_min,lower,2.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.01,n_above_hist_max,upper,3.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.01,acf1_sq,vol,0.992008377163739,max,0.9977,0.0,-0.32135199214113686,False,False,V1  GARCH-Normal
+crisis,5,0.05,R_H,lower,-0.5035652886492158,min,0.0,0.0,0.003036859620787571,False,True,V1  GARCH-Normal
+crisis,5,0.05,MDD,lower,0.5035652886492158,max,1.0,0.0,0.04368122481555995,False,True,V1  GARCH-Normal
+crisis,5,0.05,R_H,upper,0.6834226306679503,max,1.0,0.0,0.003036859620787571,False,True,V1  GARCH-Normal
+crisis,5,0.05,MRU,upper,0.6988049042798042,max,1.0,0.0,0.046677573042682934,False,True,V1  GARCH-Normal
+crisis,5,0.05,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.03217729839436918,False,False,V1  GARCH-Normal
+crisis,5,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.03339688607690258,False,False,V1  GARCH-Normal
+crisis,5,0.05,n_lower_q,lower,4.0,max,1.0,0.0012,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.05,run_lower_q,lower,3.0,max,0.9991,0.003,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.05,n_upper_q,upper,4.0,max,1.0,0.0015,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.05,run_upper_q,upper,3.0,max,0.9996,0.0049,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.05,n_below_hist_min,lower,2.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.05,n_above_hist_max,upper,3.0,max,1.0,0.0,0.0,False,False,V1  GARCH-Normal
+crisis,5,0.05,acf1_sq,vol,0.992008377163739,max,0.9977,0.0,-0.32135199214113686,False,False,V1  GARCH-Normal
+robust,20,0.01,R_H,lower,-0.2506350342742042,min,0.0249,0.0,0.009728586005849717,True,True,V1  GARCH-Normal
+robust,20,0.01,MDD,lower,0.2650774208828921,max,0.9502,0.0,0.11154676360052293,True,True,V1  GARCH-Normal
+robust,20,0.01,R_H,upper,0.3037711248013143,max,0.9843,0.0,0.009728586005849717,True,True,V1  GARCH-Normal
+robust,20,0.01,MRU,upper,0.32514869029195814,max,0.9767,0.0,0.12007074664296771,True,True,V1  GARCH-Normal
+robust,20,0.01,min_daily,lower,-0.1277708753009948,min,0.0006,0.0,-0.051248784450900225,False,False,V1  GARCH-Normal
+robust,20,0.01,max_daily,upper,0.0821409872876361,max,0.9347,0.0,0.052047322922157434,True,False,V1  GARCH-Normal
+robust,20,0.01,n_lower_q,lower,4.0,max,0.9993,0.0018,0.0,False,False,V1  GARCH-Normal
+robust,20,0.01,run_lower_q,lower,2.0,max,0.9998,0.0072,0.0,False,False,V1  GARCH-Normal
+robust,20,0.01,n_upper_q,upper,5.0,max,1.0,0.0008,0.0,False,False,V1  GARCH-Normal
+robust,20,0.01,run_upper_q,upper,2.0,max,0.9994,0.0101,0.0,False,False,V1  GARCH-Normal
+robust,20,0.01,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,20,0.01,n_above_hist_max,upper,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,20,0.01,acf1_sq,vol,0.8260240057709594,max,0.9998,0.0,-0.07194244083525625,False,False,V1  GARCH-Normal
+robust,20,0.05,R_H,lower,-0.2506350342742042,min,0.0249,0.0,0.009728586005849717,False,True,V1  GARCH-Normal
+robust,20,0.05,MDD,lower,0.2650774208828921,max,0.9502,0.0,0.11154676360052293,False,True,V1  GARCH-Normal
+robust,20,0.05,R_H,upper,0.3037711248013143,max,0.9843,0.0,0.009728586005849717,False,True,V1  GARCH-Normal
+robust,20,0.05,MRU,upper,0.32514869029195814,max,0.9767,0.0,0.12007074664296771,False,True,V1  GARCH-Normal
+robust,20,0.05,min_daily,lower,-0.1277708753009948,min,0.0006,0.0,-0.051248784450900225,False,False,V1  GARCH-Normal
+robust,20,0.05,max_daily,upper,0.0821409872876361,max,0.9347,0.0,0.052047322922157434,True,False,V1  GARCH-Normal
+robust,20,0.05,n_lower_q,lower,5.0,max,0.9798,0.0372,2.0,False,False,V1  GARCH-Normal
+robust,20,0.05,run_lower_q,lower,2.0,max,0.981,0.1311,1.0,False,False,V1  GARCH-Normal
+robust,20,0.05,n_upper_q,upper,6.0,max,0.9862,0.0236,2.0,False,False,V1  GARCH-Normal
+robust,20,0.05,run_upper_q,upper,3.0,max,0.9949,0.0274,1.0,False,False,V1  GARCH-Normal
+robust,20,0.05,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,20,0.05,n_above_hist_max,upper,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,20,0.05,acf1_sq,vol,0.8260240057709594,max,0.9998,0.0,-0.07194244083525625,False,False,V1  GARCH-Normal
+robust,10,0.01,R_H,lower,-0.21146189372862387,min,0.0126,0.0,0.0050678284849387184,True,True,V1  GARCH-Normal
+robust,10,0.01,MDD,lower,0.2650774208828921,max,0.994,0.0,0.07231091579305576,False,True,V1  GARCH-Normal
+robust,10,0.01,R_H,upper,0.294390602263771,max,0.9975,0.0,0.0050678284849387184,False,True,V1  GARCH-Normal
+robust,10,0.01,MRU,upper,0.29906986429748583,max,0.9966,0.0,0.07627433460875686,False,True,V1  GARCH-Normal
+robust,10,0.01,min_daily,lower,-0.1277708753009948,min,0.0004,0.0,-0.042374164857842615,False,False,V1  GARCH-Normal
+robust,10,0.01,max_daily,upper,0.0821409872876361,max,0.967,0.0,0.04415076992089994,True,False,V1  GARCH-Normal
+robust,10,0.01,n_lower_q,lower,2.0,max,0.9989,0.0091,0.0,False,False,V1  GARCH-Normal
+robust,10,0.01,run_lower_q,lower,2.0,max,0.9999,0.002,0.0,False,False,V1  GARCH-Normal
+robust,10,0.01,n_upper_q,upper,3.0,max,0.9998,0.0024,0.0,False,False,V1  GARCH-Normal
+robust,10,0.01,run_upper_q,upper,2.0,max,0.9996,0.005,0.0,False,False,V1  GARCH-Normal
+robust,10,0.01,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,10,0.01,n_above_hist_max,upper,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,10,0.01,acf1_sq,vol,0.8589054900890769,max,0.999,0.0,-0.14827068109386032,False,False,V1  GARCH-Normal
+robust,10,0.05,R_H,lower,-0.21146189372862387,min,0.0126,0.0,0.0050678284849387184,False,True,V1  GARCH-Normal
+robust,10,0.05,MDD,lower,0.2650774208828921,max,0.994,0.0,0.07231091579305576,False,True,V1  GARCH-Normal
+robust,10,0.05,R_H,upper,0.294390602263771,max,0.9975,0.0,0.0050678284849387184,False,True,V1  GARCH-Normal
+robust,10,0.05,MRU,upper,0.29906986429748583,max,0.9966,0.0,0.07627433460875686,False,True,V1  GARCH-Normal
+robust,10,0.05,min_daily,lower,-0.1277708753009948,min,0.0004,0.0,-0.042374164857842615,False,False,V1  GARCH-Normal
+robust,10,0.05,max_daily,upper,0.0821409872876361,max,0.967,0.0,0.04415076992089994,False,False,V1  GARCH-Normal
+robust,10,0.05,n_lower_q,lower,3.0,max,0.9848,0.0519,1.0,False,False,V1  GARCH-Normal
+robust,10,0.05,run_lower_q,lower,2.0,max,0.9928,0.0687,1.0,False,False,V1  GARCH-Normal
+robust,10,0.05,n_upper_q,upper,4.0,max,0.9937,0.023,1.0,False,False,V1  GARCH-Normal
+robust,10,0.05,run_upper_q,upper,3.0,max,0.998,0.0137,1.0,False,False,V1  GARCH-Normal
+robust,10,0.05,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,10,0.05,n_above_hist_max,upper,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,10,0.05,acf1_sq,vol,0.8589054900890769,max,0.999,0.0,-0.14827068109386032,False,False,V1  GARCH-Normal
+robust,5,0.01,R_H,lower,-0.24866046828643906,min,0.0003,0.0,0.003036859620787571,False,True,V1  GARCH-Normal
+robust,5,0.01,MDD,lower,0.24866046828643906,max,0.9996,0.0,0.04368122481555995,False,True,V1  GARCH-Normal
+robust,5,0.01,R_H,upper,0.2333012112512075,max,0.9993,0.0,0.003036859620787571,False,True,V1  GARCH-Normal
+robust,5,0.01,MRU,upper,0.2333012112512075,max,0.9993,0.0,0.046677573042682934,False,True,V1  GARCH-Normal
+robust,5,0.01,min_daily,lower,-0.1277708753009948,min,0.0,0.0,-0.03217729839436918,False,False,V1  GARCH-Normal
+robust,5,0.01,max_daily,upper,0.0821409872876361,max,0.9839,0.0,0.03339688607690258,True,False,V1  GARCH-Normal
+robust,5,0.01,n_lower_q,lower,2.0,max,0.9999,0.0023,0.0,False,False,V1  GARCH-Normal
+robust,5,0.01,run_lower_q,lower,2.0,max,1.0,0.001,0.0,False,False,V1  GARCH-Normal
+robust,5,0.01,n_upper_q,upper,3.0,max,1.0,0.0002,0.0,False,False,V1  GARCH-Normal
+robust,5,0.01,run_upper_q,upper,2.0,max,1.0,0.0018,0.0,False,False,V1  GARCH-Normal
+robust,5,0.01,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,5,0.01,n_above_hist_max,upper,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,5,0.01,acf1_sq,vol,0.9974578405579096,max,0.9987,0.0,-0.32135199214113686,False,False,V1  GARCH-Normal
+robust,5,0.05,R_H,lower,-0.24866046828643906,min,0.0003,0.0,0.003036859620787571,False,True,V1  GARCH-Normal
+robust,5,0.05,MDD,lower,0.24866046828643906,max,0.9996,0.0,0.04368122481555995,False,True,V1  GARCH-Normal
+robust,5,0.05,R_H,upper,0.2333012112512075,max,0.9993,0.0,0.003036859620787571,False,True,V1  GARCH-Normal
+robust,5,0.05,MRU,upper,0.2333012112512075,max,0.9993,0.0,0.046677573042682934,False,True,V1  GARCH-Normal
+robust,5,0.05,min_daily,lower,-0.1277708753009948,min,0.0,0.0,-0.03217729839436918,False,False,V1  GARCH-Normal
+robust,5,0.05,max_daily,upper,0.0821409872876361,max,0.9839,0.0,0.03339688607690258,False,False,V1  GARCH-Normal
+robust,5,0.05,n_lower_q,lower,3.0,max,0.9988,0.0084,0.0,False,False,V1  GARCH-Normal
+robust,5,0.05,run_lower_q,lower,2.0,max,0.9961,0.0336,0.0,False,False,V1  GARCH-Normal
+robust,5,0.05,n_upper_q,upper,4.0,max,1.0,0.0015,0.0,False,False,V1  GARCH-Normal
+robust,5,0.05,run_upper_q,upper,3.0,max,0.9996,0.0049,0.0,False,False,V1  GARCH-Normal
+robust,5,0.05,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,5,0.05,n_above_hist_max,upper,0.0,max,1.0,1.0,0.0,False,False,V1  GARCH-Normal
+robust,5,0.05,acf1_sq,vol,0.9974578405579096,max,0.9987,0.0,-0.32135199214113686,False,False,V1  GARCH-Normal
+crisis,20,0.01,R_H,lower,-1.1992809637719102,min,0.0,0.0,0.014149650095711896,False,True,V2  GJR-GARCH-t
+crisis,20,0.01,MDD,lower,1.2097010474210221,max,1.0,0.0,0.07999634942355989,False,True,V2  GJR-GARCH-t
+crisis,20,0.01,R_H,upper,1.2878929887458925,max,1.0,0.0,0.014149650095711896,False,True,V2  GJR-GARCH-t
+crisis,20,0.01,MRU,upper,1.2878929887458925,max,1.0,0.0,0.09152798428171896,False,True,V2  GJR-GARCH-t
+crisis,20,0.01,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.0382377539089203,False,False,V2  GJR-GARCH-t
+crisis,20,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.040586724277819355,False,False,V2  GJR-GARCH-t
+crisis,20,0.01,n_lower_q,lower,11.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.01,run_lower_q,lower,3.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.01,n_upper_q,upper,9.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.01,run_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.01,n_below_hist_min,lower,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.01,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.01,acf1_sq,vol,0.3019710661879472,max,0.9421,0.0,-0.07800321619209147,True,False,V2  GJR-GARCH-t
+crisis,20,0.05,R_H,lower,-1.1992809637719102,min,0.0,0.0,0.014149650095711896,False,True,V2  GJR-GARCH-t
+crisis,20,0.05,MDD,lower,1.2097010474210221,max,1.0,0.0,0.07999634942355989,False,True,V2  GJR-GARCH-t
+crisis,20,0.05,R_H,upper,1.2878929887458925,max,1.0,0.0,0.014149650095711896,False,True,V2  GJR-GARCH-t
+crisis,20,0.05,MRU,upper,1.2878929887458925,max,1.0,0.0,0.09152798428171896,False,True,V2  GJR-GARCH-t
+crisis,20,0.05,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.0382377539089203,False,False,V2  GJR-GARCH-t
+crisis,20,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.040586724277819355,False,False,V2  GJR-GARCH-t
+crisis,20,0.05,n_lower_q,lower,12.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.05,run_lower_q,lower,3.0,max,0.9998,0.0039,0.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.05,n_upper_q,upper,12.0,max,1.0,0.0,1.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.05,run_upper_q,upper,3.0,max,0.9997,0.0031,1.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.05,n_below_hist_min,lower,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.05,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,20,0.05,acf1_sq,vol,0.3019710661879472,max,0.9421,0.0,-0.07800321619209147,True,False,V2  GJR-GARCH-t
+crisis,10,0.01,R_H,lower,-0.8260069609847254,min,0.0,0.0,0.006660299466500282,False,True,V2  GJR-GARCH-t
+crisis,10,0.01,MDD,lower,0.8260069609847254,max,1.0,0.0,0.050915159949538005,False,True,V2  GJR-GARCH-t
+crisis,10,0.01,R_H,upper,1.0139448617962232,max,1.0,0.0,0.006660299466500282,False,True,V2  GJR-GARCH-t
+crisis,10,0.01,MRU,upper,1.0139448617962232,max,1.0,0.0,0.05738324253879737,False,True,V2  GJR-GARCH-t
+crisis,10,0.01,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.030380197023257838,False,False,V2  GJR-GARCH-t
+crisis,10,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.03244322275980544,False,False,V2  GJR-GARCH-t
+crisis,10,0.01,n_lower_q,lower,7.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.01,run_lower_q,lower,3.0,max,1.0,0.0002,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.01,n_upper_q,upper,5.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.01,run_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.01,n_below_hist_min,lower,3.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.01,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.01,acf1_sq,vol,0.4738888716474202,max,0.9687,0.0,-0.15124466217844348,True,False,V2  GJR-GARCH-t
+crisis,10,0.05,R_H,lower,-0.8260069609847254,min,0.0,0.0,0.006660299466500282,False,True,V2  GJR-GARCH-t
+crisis,10,0.05,MDD,lower,0.8260069609847254,max,1.0,0.0,0.050915159949538005,False,True,V2  GJR-GARCH-t
+crisis,10,0.05,R_H,upper,1.0139448617962232,max,1.0,0.0,0.006660299466500282,False,True,V2  GJR-GARCH-t
+crisis,10,0.05,MRU,upper,1.0139448617962232,max,1.0,0.0,0.05738324253879737,False,True,V2  GJR-GARCH-t
+crisis,10,0.05,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.030380197023257838,False,False,V2  GJR-GARCH-t
+crisis,10,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.03244322275980544,False,False,V2  GJR-GARCH-t
+crisis,10,0.05,n_lower_q,lower,7.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.05,run_lower_q,lower,3.0,max,0.9999,0.0021,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.05,n_upper_q,upper,7.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.05,run_upper_q,upper,3.0,max,1.0,0.0012,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.05,n_below_hist_min,lower,3.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.05,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,10,0.05,acf1_sq,vol,0.4738888716474202,max,0.9687,0.0,-0.15124466217844348,False,False,V2  GJR-GARCH-t
+crisis,5,0.01,R_H,lower,-0.5035652886492158,min,0.0,0.0,0.002990738722490188,False,True,V2  GJR-GARCH-t
+crisis,5,0.01,MDD,lower,0.5035652886492158,max,1.0,0.0,0.0302792685958088,False,True,V2  GJR-GARCH-t
+crisis,5,0.01,R_H,upper,0.6834226306679503,max,1.0,0.0,0.002990738722490188,False,True,V2  GJR-GARCH-t
+crisis,5,0.01,MRU,upper,0.6988049042798042,max,1.0,0.0,0.033315967022505506,False,True,V2  GJR-GARCH-t
+crisis,5,0.01,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.02235889829456329,False,False,V2  GJR-GARCH-t
+crisis,5,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.024053195708623618,False,False,V2  GJR-GARCH-t
+crisis,5,0.01,n_lower_q,lower,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.01,run_lower_q,lower,3.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.01,n_upper_q,upper,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.01,run_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.01,n_below_hist_min,lower,2.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.01,n_above_hist_max,upper,3.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.01,acf1_sq,vol,0.992008377163739,max,0.9973,0.0,-0.31772520523261527,False,False,V2  GJR-GARCH-t
+crisis,5,0.05,R_H,lower,-0.5035652886492158,min,0.0,0.0,0.002990738722490188,False,True,V2  GJR-GARCH-t
+crisis,5,0.05,MDD,lower,0.5035652886492158,max,1.0,0.0,0.0302792685958088,False,True,V2  GJR-GARCH-t
+crisis,5,0.05,R_H,upper,0.6834226306679503,max,1.0,0.0,0.002990738722490188,False,True,V2  GJR-GARCH-t
+crisis,5,0.05,MRU,upper,0.6988049042798042,max,1.0,0.0,0.033315967022505506,False,True,V2  GJR-GARCH-t
+crisis,5,0.05,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.02235889829456329,False,False,V2  GJR-GARCH-t
+crisis,5,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.024053195708623618,False,False,V2  GJR-GARCH-t
+crisis,5,0.05,n_lower_q,lower,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.05,run_lower_q,lower,3.0,max,1.0,0.0007,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.05,n_upper_q,upper,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.05,run_upper_q,upper,3.0,max,1.0,0.0004,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.05,n_below_hist_min,lower,2.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.05,n_above_hist_max,upper,3.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+crisis,5,0.05,acf1_sq,vol,0.992008377163739,max,0.9973,0.0,-0.31772520523261527,False,False,V2  GJR-GARCH-t
+robust,20,0.01,R_H,lower,-0.2506350342742042,min,0.0115,0.0,0.014149650095711896,True,True,V2  GJR-GARCH-t
+robust,20,0.01,MDD,lower,0.2650774208828921,max,0.984,0.0,0.07999634942355989,True,True,V2  GJR-GARCH-t
+robust,20,0.01,R_H,upper,0.3037711248013143,max,0.9978,0.0,0.014149650095711896,False,True,V2  GJR-GARCH-t
+robust,20,0.01,MRU,upper,0.32514869029195814,max,0.997,0.0,0.09152798428171896,False,True,V2  GJR-GARCH-t
+robust,20,0.01,min_daily,lower,-0.1277708753009948,min,0.0038,0.0,-0.0382377539089203,False,False,V2  GJR-GARCH-t
+robust,20,0.01,max_daily,upper,0.0821409872876361,max,0.9527,0.0,0.040586724277819355,True,False,V2  GJR-GARCH-t
+robust,20,0.01,n_lower_q,lower,4.0,max,0.9997,0.0004,0.0,False,False,V2  GJR-GARCH-t
+robust,20,0.01,run_lower_q,lower,2.0,max,1.0,0.0021,0.0,False,False,V2  GJR-GARCH-t
+robust,20,0.01,n_upper_q,upper,5.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+robust,20,0.01,run_upper_q,upper,2.0,max,1.0,0.002,0.0,False,False,V2  GJR-GARCH-t
+robust,20,0.01,n_below_hist_min,lower,0.0,max,0.9997,0.9997,0.0,False,False,V2  GJR-GARCH-t
+robust,20,0.01,n_above_hist_max,upper,0.0,max,0.9992,0.9992,0.0,False,False,V2  GJR-GARCH-t
+robust,20,0.01,acf1_sq,vol,0.8260240057709594,max,0.9997,0.0,-0.07800321619209147,False,False,V2  GJR-GARCH-t
+robust,20,0.05,R_H,lower,-0.2506350342742042,min,0.0115,0.0,0.014149650095711896,False,True,V2  GJR-GARCH-t
+robust,20,0.05,MDD,lower,0.2650774208828921,max,0.984,0.0,0.07999634942355989,False,True,V2  GJR-GARCH-t
+robust,20,0.05,R_H,upper,0.3037711248013143,max,0.9978,0.0,0.014149650095711896,False,True,V2  GJR-GARCH-t
+robust,20,0.05,MRU,upper,0.32514869029195814,max,0.997,0.0,0.09152798428171896,False,True,V2  GJR-GARCH-t
+robust,20,0.05,min_daily,lower,-0.1277708753009948,min,0.0038,0.0,-0.0382377539089203,False,False,V2  GJR-GARCH-t
+robust,20,0.05,max_daily,upper,0.0821409872876361,max,0.9527,0.0,0.040586724277819355,False,False,V2  GJR-GARCH-t
+robust,20,0.05,n_lower_q,lower,5.0,max,0.9975,0.0049,0.0,False,False,V2  GJR-GARCH-t
+robust,20,0.05,run_lower_q,lower,2.0,max,0.9959,0.038,0.0,False,False,V2  GJR-GARCH-t
+robust,20,0.05,n_upper_q,upper,6.0,max,0.9994,0.0014,1.0,False,False,V2  GJR-GARCH-t
+robust,20,0.05,run_upper_q,upper,3.0,max,0.9997,0.0031,1.0,False,False,V2  GJR-GARCH-t
+robust,20,0.05,n_below_hist_min,lower,0.0,max,0.9997,0.9997,0.0,False,False,V2  GJR-GARCH-t
+robust,20,0.05,n_above_hist_max,upper,0.0,max,0.9992,0.9992,0.0,False,False,V2  GJR-GARCH-t
+robust,20,0.05,acf1_sq,vol,0.8260240057709594,max,0.9997,0.0,-0.07800321619209147,False,False,V2  GJR-GARCH-t
+robust,10,0.01,R_H,lower,-0.21146189372862387,min,0.0056,0.0,0.006660299466500282,False,True,V2  GJR-GARCH-t
+robust,10,0.01,MDD,lower,0.2650774208828921,max,0.9973,0.0,0.050915159949538005,False,True,V2  GJR-GARCH-t
+robust,10,0.01,R_H,upper,0.294390602263771,max,0.9998,0.0,0.006660299466500282,False,True,V2  GJR-GARCH-t
+robust,10,0.01,MRU,upper,0.29906986429748583,max,0.9998,0.0,0.05738324253879737,False,True,V2  GJR-GARCH-t
+robust,10,0.01,min_daily,lower,-0.1277708753009948,min,0.0015,0.0,-0.030380197023257838,False,False,V2  GJR-GARCH-t
+robust,10,0.01,max_daily,upper,0.0821409872876361,max,0.9766,0.0,0.03244322275980544,True,False,V2  GJR-GARCH-t
+robust,10,0.01,n_lower_q,lower,2.0,max,0.9995,0.0032,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.01,run_lower_q,lower,2.0,max,0.9998,0.0005,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.01,n_upper_q,upper,3.0,max,1.0,0.0001,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.01,run_upper_q,upper,2.0,max,1.0,0.0009,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.01,n_below_hist_min,lower,0.0,max,0.9999,0.9999,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.01,n_above_hist_max,upper,0.0,max,0.9997,0.9997,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.01,acf1_sq,vol,0.8589054900890769,max,0.9977,0.0,-0.15124466217844348,False,False,V2  GJR-GARCH-t
+robust,10,0.05,R_H,lower,-0.21146189372862387,min,0.0056,0.0,0.006660299466500282,False,True,V2  GJR-GARCH-t
+robust,10,0.05,MDD,lower,0.2650774208828921,max,0.9973,0.0,0.050915159949538005,False,True,V2  GJR-GARCH-t
+robust,10,0.05,R_H,upper,0.294390602263771,max,0.9998,0.0,0.006660299466500282,False,True,V2  GJR-GARCH-t
+robust,10,0.05,MRU,upper,0.29906986429748583,max,0.9998,0.0,0.05738324253879737,False,True,V2  GJR-GARCH-t
+robust,10,0.05,min_daily,lower,-0.1277708753009948,min,0.0015,0.0,-0.030380197023257838,False,False,V2  GJR-GARCH-t
+robust,10,0.05,max_daily,upper,0.0821409872876361,max,0.9766,0.0,0.03244322275980544,False,False,V2  GJR-GARCH-t
+robust,10,0.05,n_lower_q,lower,3.0,max,0.9969,0.0131,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.05,run_lower_q,lower,2.0,max,0.9978,0.0194,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.05,n_upper_q,upper,4.0,max,0.9999,0.0015,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.05,run_upper_q,upper,3.0,max,1.0,0.0012,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.05,n_below_hist_min,lower,0.0,max,0.9999,0.9999,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.05,n_above_hist_max,upper,0.0,max,0.9997,0.9997,0.0,False,False,V2  GJR-GARCH-t
+robust,10,0.05,acf1_sq,vol,0.8589054900890769,max,0.9977,0.0,-0.15124466217844348,False,False,V2  GJR-GARCH-t
+robust,5,0.01,R_H,lower,-0.24866046828643906,min,0.0002,0.0,0.002990738722490188,False,True,V2  GJR-GARCH-t
+robust,5,0.01,MDD,lower,0.24866046828643906,max,0.9998,0.0,0.0302792685958088,False,True,V2  GJR-GARCH-t
+robust,5,0.01,R_H,upper,0.2333012112512075,max,1.0,0.0,0.002990738722490188,False,True,V2  GJR-GARCH-t
+robust,5,0.01,MRU,upper,0.2333012112512075,max,1.0,0.0,0.033315967022505506,False,True,V2  GJR-GARCH-t
+robust,5,0.01,min_daily,lower,-0.1277708753009948,min,0.0016,0.0,-0.02235889829456329,False,False,V2  GJR-GARCH-t
+robust,5,0.01,max_daily,upper,0.0821409872876361,max,0.9901,0.0,0.024053195708623618,False,False,V2  GJR-GARCH-t
+robust,5,0.01,n_lower_q,lower,2.0,max,1.0,0.001,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.01,run_lower_q,lower,2.0,max,1.0,0.0004,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.01,n_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.01,run_upper_q,upper,2.0,max,1.0,0.0003,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.01,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.01,n_above_hist_max,upper,0.0,max,0.9996,0.9996,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.01,acf1_sq,vol,0.9974578405579096,max,0.999,0.0,-0.31772520523261527,False,False,V2  GJR-GARCH-t
+robust,5,0.05,R_H,lower,-0.24866046828643906,min,0.0002,0.0,0.002990738722490188,False,True,V2  GJR-GARCH-t
+robust,5,0.05,MDD,lower,0.24866046828643906,max,0.9998,0.0,0.0302792685958088,False,True,V2  GJR-GARCH-t
+robust,5,0.05,R_H,upper,0.2333012112512075,max,1.0,0.0,0.002990738722490188,False,True,V2  GJR-GARCH-t
+robust,5,0.05,MRU,upper,0.2333012112512075,max,1.0,0.0,0.033315967022505506,False,True,V2  GJR-GARCH-t
+robust,5,0.05,min_daily,lower,-0.1277708753009948,min,0.0016,0.0,-0.02235889829456329,False,False,V2  GJR-GARCH-t
+robust,5,0.05,max_daily,upper,0.0821409872876361,max,0.9901,0.0,0.024053195708623618,False,False,V2  GJR-GARCH-t
+robust,5,0.05,n_lower_q,lower,3.0,max,1.0,0.0015,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.05,run_lower_q,lower,2.0,max,0.9993,0.0074,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.05,n_upper_q,upper,4.0,max,1.0,0.0,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.05,run_upper_q,upper,3.0,max,1.0,0.0004,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.05,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.05,n_above_hist_max,upper,0.0,max,0.9996,0.9996,0.0,False,False,V2  GJR-GARCH-t
+robust,5,0.05,acf1_sq,vol,0.9974578405579096,max,0.999,0.0,-0.31772520523261527,False,False,V2  GJR-GARCH-t
+crisis,20,0.01,R_H,lower,-1.1992809637719102,min,0.0,0.0,0.013336288705028154,False,True,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,MDD,lower,1.2097010474210221,max,1.0,0.0,0.08268872706151363,False,True,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,R_H,upper,1.2878929887458925,max,1.0,0.0,0.013336288705028154,False,True,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,MRU,upper,1.2878929887458925,max,1.0,0.0,0.09452756886388289,False,True,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,min_daily,lower,-0.2813820758453232,min,0.0001,0.0,-0.039918500358414835,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.04107270489488081,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,n_lower_q,lower,11.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,run_lower_q,lower,3.0,max,1.0,0.0001,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,n_upper_q,upper,9.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,run_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,n_below_hist_min,lower,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,acf1_sq,vol,0.3019710661879472,max,0.941,0.0,-0.07713702648342466,True,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,R_H,lower,-1.1992809637719102,min,0.0,0.0,0.013336288705028154,False,True,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,MDD,lower,1.2097010474210221,max,1.0,0.0,0.08268872706151363,False,True,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,R_H,upper,1.2878929887458925,max,1.0,0.0,0.013336288705028154,False,True,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,MRU,upper,1.2878929887458925,max,1.0,0.0,0.09452756886388289,False,True,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,min_daily,lower,-0.2813820758453232,min,0.0001,0.0,-0.039918500358414835,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.04107270489488081,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,n_lower_q,lower,12.0,max,1.0,0.0,1.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,run_lower_q,lower,3.0,max,0.9999,0.0044,1.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,n_upper_q,upper,12.0,max,1.0,0.0,1.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,run_upper_q,upper,3.0,max,0.9993,0.0062,1.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,n_below_hist_min,lower,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.05,acf1_sq,vol,0.3019710661879472,max,0.941,0.0,-0.07713702648342466,True,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,R_H,lower,-0.8260069609847254,min,0.0,0.0,0.006514883963699116,False,True,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,MDD,lower,0.8260069609847254,max,1.0,0.0,0.05301953263520669,False,True,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,R_H,upper,1.0139448617962232,max,1.0,0.0,0.006514883963699116,False,True,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,MRU,upper,1.0139448617962232,max,1.0,0.0,0.05885778311984262,False,True,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.03164505606881153,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.033163926975061986,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,n_lower_q,lower,7.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,run_lower_q,lower,3.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,n_upper_q,upper,5.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,run_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,n_below_hist_min,lower,3.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.01,acf1_sq,vol,0.4738888716474202,max,0.9678,0.0,-0.14427822888792835,True,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,R_H,lower,-0.8260069609847254,min,0.0,0.0,0.006514883963699116,False,True,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,MDD,lower,0.8260069609847254,max,1.0,0.0,0.05301953263520669,False,True,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,R_H,upper,1.0139448617962232,max,1.0,0.0,0.006514883963699116,False,True,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,MRU,upper,1.0139448617962232,max,1.0,0.0,0.05885778311984262,False,True,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.03164505606881153,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.033163926975061986,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,n_lower_q,lower,7.0,max,1.0,0.0001,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,run_lower_q,lower,3.0,max,1.0,0.0022,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,n_upper_q,upper,7.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,run_upper_q,upper,3.0,max,0.9997,0.0026,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,n_below_hist_min,lower,3.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,10,0.05,acf1_sq,vol,0.4738888716474202,max,0.9678,0.0,-0.14427822888792835,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,R_H,lower,-0.5035652886492158,min,0.0,0.0,0.004030789579801861,False,True,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,MDD,lower,0.5035652886492158,max,1.0,0.0,0.031160270108327583,False,True,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,R_H,upper,0.6834226306679503,max,1.0,0.0,0.004030789579801861,False,True,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,MRU,upper,0.6988049042798042,max,1.0,0.0,0.034340331472046765,False,True,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.023145024102428892,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.02457358104752717,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,n_lower_q,lower,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,run_lower_q,lower,3.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,n_upper_q,upper,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,run_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,n_below_hist_min,lower,2.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,n_above_hist_max,upper,3.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.01,acf1_sq,vol,0.992008377163739,max,0.9976,0.0,-0.31445004339157573,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,R_H,lower,-0.5035652886492158,min,0.0,0.0,0.004030789579801861,False,True,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,MDD,lower,0.5035652886492158,max,1.0,0.0,0.031160270108327583,False,True,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,R_H,upper,0.6834226306679503,max,1.0,0.0,0.004030789579801861,False,True,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,MRU,upper,0.6988049042798042,max,1.0,0.0,0.034340331472046765,False,True,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,min_daily,lower,-0.2813820758453232,min,0.0,0.0,-0.023145024102428892,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,max_daily,upper,0.4258324109325982,max,1.0,0.0,0.02457358104752717,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,n_lower_q,lower,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,run_lower_q,lower,3.0,max,1.0,0.0012,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,n_upper_q,upper,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,run_upper_q,upper,3.0,max,1.0,0.0011,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,n_below_hist_min,lower,2.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,n_above_hist_max,upper,3.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+crisis,5,0.05,acf1_sq,vol,0.992008377163739,max,0.9976,0.0,-0.31445004339157573,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.01,R_H,lower,-0.2506350342742042,min,0.0082,0.0,0.013336288705028154,False,True,V3  start at 28 Feb 2020 σ
+robust,20,0.01,MDD,lower,0.2650774208828921,max,0.9857,0.0,0.08268872706151363,True,True,V3  start at 28 Feb 2020 σ
+robust,20,0.01,R_H,upper,0.3037711248013143,max,0.9934,0.0,0.013336288705028154,False,True,V3  start at 28 Feb 2020 σ
+robust,20,0.01,MRU,upper,0.32514869029195814,max,0.9918,0.0,0.09452756886388289,False,True,V3  start at 28 Feb 2020 σ
+robust,20,0.01,min_daily,lower,-0.1277708753009948,min,0.0048,0.0,-0.039918500358414835,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.01,max_daily,upper,0.0821409872876361,max,0.9451,0.0,0.04107270489488081,True,False,V3  start at 28 Feb 2020 σ
+robust,20,0.01,n_lower_q,lower,4.0,max,0.9999,0.0004,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.01,run_lower_q,lower,2.0,max,0.9999,0.0023,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.01,n_upper_q,upper,5.0,max,1.0,0.0001,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.01,run_upper_q,upper,2.0,max,1.0,0.0032,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.01,n_below_hist_min,lower,0.0,max,0.9997,0.9997,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.01,n_above_hist_max,upper,0.0,max,0.9988,0.9988,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.01,acf1_sq,vol,0.8260240057709594,max,0.9998,0.0,-0.07713702648342466,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.05,R_H,lower,-0.2506350342742042,min,0.0082,0.0,0.013336288705028154,False,True,V3  start at 28 Feb 2020 σ
+robust,20,0.05,MDD,lower,0.2650774208828921,max,0.9857,0.0,0.08268872706151363,False,True,V3  start at 28 Feb 2020 σ
+robust,20,0.05,R_H,upper,0.3037711248013143,max,0.9934,0.0,0.013336288705028154,False,True,V3  start at 28 Feb 2020 σ
+robust,20,0.05,MRU,upper,0.32514869029195814,max,0.9918,0.0,0.09452756886388289,False,True,V3  start at 28 Feb 2020 σ
+robust,20,0.05,min_daily,lower,-0.1277708753009948,min,0.0048,0.0,-0.039918500358414835,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.05,max_daily,upper,0.0821409872876361,max,0.9451,0.0,0.04107270489488081,True,False,V3  start at 28 Feb 2020 σ
+robust,20,0.05,n_lower_q,lower,5.0,max,0.9968,0.0062,1.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.05,run_lower_q,lower,2.0,max,0.9955,0.042,1.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.05,n_upper_q,upper,6.0,max,0.9983,0.0032,1.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.05,run_upper_q,upper,3.0,max,0.9993,0.0062,1.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.05,n_below_hist_min,lower,0.0,max,0.9997,0.9997,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.05,n_above_hist_max,upper,0.0,max,0.9988,0.9988,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,20,0.05,acf1_sq,vol,0.8260240057709594,max,0.9998,0.0,-0.07713702648342466,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.01,R_H,lower,-0.21146189372862387,min,0.0036,0.0,0.006514883963699116,False,True,V3  start at 28 Feb 2020 σ
+robust,10,0.01,MDD,lower,0.2650774208828921,max,0.9974,0.0,0.05301953263520669,False,True,V3  start at 28 Feb 2020 σ
+robust,10,0.01,R_H,upper,0.294390602263771,max,0.9993,0.0,0.006514883963699116,False,True,V3  start at 28 Feb 2020 σ
+robust,10,0.01,MRU,upper,0.29906986429748583,max,0.9992,0.0,0.05885778311984262,False,True,V3  start at 28 Feb 2020 σ
+robust,10,0.01,min_daily,lower,-0.1277708753009948,min,0.002,0.0,-0.03164505606881153,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.01,max_daily,upper,0.0821409872876361,max,0.9728,0.0,0.033163926975061986,True,False,V3  start at 28 Feb 2020 σ
+robust,10,0.01,n_lower_q,lower,2.0,max,0.9995,0.0044,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.01,run_lower_q,lower,2.0,max,1.0,0.0004,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.01,n_upper_q,upper,3.0,max,1.0,0.0003,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.01,run_upper_q,upper,2.0,max,1.0,0.0009,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.01,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.01,n_above_hist_max,upper,0.0,max,0.9998,0.9998,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.01,acf1_sq,vol,0.8589054900890769,max,0.9982,0.0,-0.14427822888792835,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.05,R_H,lower,-0.21146189372862387,min,0.0036,0.0,0.006514883963699116,False,True,V3  start at 28 Feb 2020 σ
+robust,10,0.05,MDD,lower,0.2650774208828921,max,0.9974,0.0,0.05301953263520669,False,True,V3  start at 28 Feb 2020 σ
+robust,10,0.05,R_H,upper,0.294390602263771,max,0.9993,0.0,0.006514883963699116,False,True,V3  start at 28 Feb 2020 σ
+robust,10,0.05,MRU,upper,0.29906986429748583,max,0.9992,0.0,0.05885778311984262,False,True,V3  start at 28 Feb 2020 σ
+robust,10,0.05,min_daily,lower,-0.1277708753009948,min,0.002,0.0,-0.03164505606881153,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.05,max_daily,upper,0.0821409872876361,max,0.9728,0.0,0.033163926975061986,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.05,n_lower_q,lower,3.0,max,0.9972,0.0138,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.05,run_lower_q,lower,2.0,max,0.9978,0.0206,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.05,n_upper_q,upper,4.0,max,0.9993,0.0033,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.05,run_upper_q,upper,3.0,max,0.9997,0.0026,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.05,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.05,n_above_hist_max,upper,0.0,max,0.9998,0.9998,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,10,0.05,acf1_sq,vol,0.8589054900890769,max,0.9982,0.0,-0.14427822888792835,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.01,R_H,lower,-0.24866046828643906,min,0.0001,0.0,0.004030789579801861,False,True,V3  start at 28 Feb 2020 σ
+robust,5,0.01,MDD,lower,0.24866046828643906,max,0.9998,0.0,0.031160270108327583,False,True,V3  start at 28 Feb 2020 σ
+robust,5,0.01,R_H,upper,0.2333012112512075,max,0.9999,0.0,0.004030789579801861,False,True,V3  start at 28 Feb 2020 σ
+robust,5,0.01,MRU,upper,0.2333012112512075,max,0.9997,0.0,0.034340331472046765,False,True,V3  start at 28 Feb 2020 σ
+robust,5,0.01,min_daily,lower,-0.1277708753009948,min,0.0015,0.0,-0.023145024102428892,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.01,max_daily,upper,0.0821409872876361,max,0.9879,0.0,0.02457358104752717,True,False,V3  start at 28 Feb 2020 σ
+robust,5,0.01,n_lower_q,lower,2.0,max,1.0,0.0009,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.01,run_lower_q,lower,2.0,max,1.0,0.0005,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.01,n_upper_q,upper,3.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.01,run_upper_q,upper,2.0,max,1.0,0.0005,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.01,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.01,n_above_hist_max,upper,0.0,max,0.9996,0.9996,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.01,acf1_sq,vol,0.9974578405579096,max,0.999,0.0,-0.31445004339157573,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.05,R_H,lower,-0.24866046828643906,min,0.0001,0.0,0.004030789579801861,False,True,V3  start at 28 Feb 2020 σ
+robust,5,0.05,MDD,lower,0.24866046828643906,max,0.9998,0.0,0.031160270108327583,False,True,V3  start at 28 Feb 2020 σ
+robust,5,0.05,R_H,upper,0.2333012112512075,max,0.9999,0.0,0.004030789579801861,False,True,V3  start at 28 Feb 2020 σ
+robust,5,0.05,MRU,upper,0.2333012112512075,max,0.9997,0.0,0.034340331472046765,False,True,V3  start at 28 Feb 2020 σ
+robust,5,0.05,min_daily,lower,-0.1277708753009948,min,0.0015,0.0,-0.023145024102428892,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.05,max_daily,upper,0.0821409872876361,max,0.9879,0.0,0.02457358104752717,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.05,n_lower_q,lower,3.0,max,1.0,0.0022,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.05,run_lower_q,lower,2.0,max,0.9988,0.0075,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.05,n_upper_q,upper,4.0,max,1.0,0.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.05,run_upper_q,upper,3.0,max,1.0,0.0011,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.05,n_below_hist_min,lower,0.0,max,1.0,1.0,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.05,n_above_hist_max,upper,0.0,max,0.9996,0.9996,0.0,False,False,V3  start at 28 Feb 2020 σ
+robust,5,0.05,acf1_sq,vol,0.9974578405579096,max,0.999,0.0,-0.31445004339157573,False,False,V3  start at 28 Feb 2020 σ
+crisis,20,0.01,R_H,lower,-1.1992809637719102,min,0.0007,0.0,0.011018933942558758,False,True,V4  start at max σ (2008)
+crisis,20,0.01,MDD,lower,1.2097010474210221,max,0.9986,0.0,0.25110734113861377,False,True,V4  start at max σ (2008)
+crisis,20,0.01,R_H,upper,1.2878929887458925,max,0.9999,0.0,0.011018933942558758,False,True,V4  start at max σ (2008)
+crisis,20,0.01,MRU,upper,1.2878929887458925,max,0.9993,0.0,0.2627349019625598,False,True,V4  start at max σ (2008)
+crisis,20,0.01,min_daily,lower,-0.2813820758453232,min,0.025,0.0,-0.11792925729678241,True,False,V4  start at max σ (2008)
+crisis,20,0.01,max_daily,upper,0.4258324109325982,max,0.9977,0.0,0.11821147952321054,False,False,V4  start at max σ (2008)
+crisis,20,0.01,n_lower_q,lower,11.0,max,0.9998,0.0001,3.0,False,False,V4  start at max σ (2008)
+crisis,20,0.01,run_lower_q,lower,3.0,max,0.9914,0.0436,1.0,False,False,V4  start at max σ (2008)
+crisis,20,0.01,n_upper_q,upper,9.0,max,0.9987,0.0033,3.0,False,False,V4  start at max σ (2008)
+crisis,20,0.01,run_upper_q,upper,3.0,max,0.9904,0.051,1.0,False,False,V4  start at max σ (2008)
+crisis,20,0.01,n_below_hist_min,lower,4.0,max,0.9999,0.0002,0.0,False,False,V4  start at max σ (2008)
+crisis,20,0.01,n_above_hist_max,upper,4.0,max,0.9994,0.0018,0.0,False,False,V4  start at max σ (2008)
+crisis,20,0.01,acf1_sq,vol,0.3019710661879472,max,0.942,0.0,-0.07699451975419855,True,False,V4  start at max σ (2008)
+crisis,20,0.05,R_H,lower,-1.1992809637719102,min,0.0007,0.0,0.011018933942558758,False,True,V4  start at max σ (2008)
+crisis,20,0.05,MDD,lower,1.2097010474210221,max,0.9986,0.0,0.25110734113861377,False,True,V4  start at max σ (2008)
+crisis,20,0.05,R_H,upper,1.2878929887458925,max,0.9999,0.0,0.011018933942558758,False,True,V4  start at max σ (2008)
+crisis,20,0.05,MRU,upper,1.2878929887458925,max,0.9993,0.0,0.2627349019625598,False,True,V4  start at max σ (2008)
+crisis,20,0.05,min_daily,lower,-0.2813820758453232,min,0.025,0.0,-0.11792925729678241,False,False,V4  start at max σ (2008)
+crisis,20,0.05,max_daily,upper,0.4258324109325982,max,0.9977,0.0,0.11821147952321054,False,False,V4  start at max σ (2008)
+crisis,20,0.05,n_lower_q,lower,12.0,max,0.999,0.0012,5.0,False,False,V4  start at max σ (2008)
+crisis,20,0.05,run_lower_q,lower,3.0,max,0.9398,0.1539,2.0,True,False,V4  start at max σ (2008)
+crisis,20,0.05,n_upper_q,upper,12.0,max,0.9995,0.003,5.0,False,False,V4  start at max σ (2008)
+crisis,20,0.05,run_upper_q,upper,3.0,max,0.9324,0.1851,2.0,True,False,V4  start at max σ (2008)
+crisis,20,0.05,n_below_hist_min,lower,4.0,max,0.9999,0.0002,0.0,False,False,V4  start at max σ (2008)
+crisis,20,0.05,n_above_hist_max,upper,4.0,max,0.9994,0.0018,0.0,False,False,V4  start at max σ (2008)
+crisis,20,0.05,acf1_sq,vol,0.3019710661879472,max,0.942,0.0,-0.07699451975419855,True,False,V4  start at max σ (2008)
+crisis,10,0.01,R_H,lower,-0.8260069609847254,min,0.001,0.0,0.005059029361813145,False,True,V4  start at max σ (2008)
+crisis,10,0.01,MDD,lower,0.8260069609847254,max,0.9981,0.0,0.16241257461853914,False,True,V4  start at max σ (2008)
+crisis,10,0.01,R_H,upper,1.0139448617962232,max,1.0,0.0,0.005059029361813145,False,True,V4  start at max σ (2008)
+crisis,10,0.01,MRU,upper,1.0139448617962232,max,0.9999,0.0,0.16793435323266362,False,True,V4  start at max σ (2008)
+crisis,10,0.01,min_daily,lower,-0.2813820758453232,min,0.014,0.0,-0.09489531391604517,True,False,V4  start at max σ (2008)
+crisis,10,0.01,max_daily,upper,0.4258324109325982,max,0.9987,0.0,0.09667403531467975,False,False,V4  start at max σ (2008)
+crisis,10,0.01,n_lower_q,lower,7.0,max,1.0,0.0004,1.0,False,False,V4  start at max σ (2008)
+crisis,10,0.01,run_lower_q,lower,3.0,max,0.9958,0.0186,1.0,False,False,V4  start at max σ (2008)
+crisis,10,0.01,n_upper_q,upper,5.0,max,0.9978,0.0139,1.0,False,False,V4  start at max σ (2008)
+crisis,10,0.01,run_upper_q,upper,3.0,max,0.9965,0.0242,1.0,False,False,V4  start at max σ (2008)
+crisis,10,0.01,n_below_hist_min,lower,3.0,max,1.0,0.0001,0.0,False,False,V4  start at max σ (2008)
+crisis,10,0.01,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V4  start at max σ (2008)
+crisis,10,0.01,acf1_sq,vol,0.4738888716474202,max,0.9683,0.0,-0.1443341318025031,True,False,V4  start at max σ (2008)
+crisis,10,0.05,R_H,lower,-0.8260069609847254,min,0.001,0.0,0.005059029361813145,False,True,V4  start at max σ (2008)
+crisis,10,0.05,MDD,lower,0.8260069609847254,max,0.9981,0.0,0.16241257461853914,False,True,V4  start at max σ (2008)
+crisis,10,0.05,R_H,upper,1.0139448617962232,max,1.0,0.0,0.005059029361813145,False,True,V4  start at max σ (2008)
+crisis,10,0.05,MRU,upper,1.0139448617962232,max,0.9999,0.0,0.16793435323266362,False,True,V4  start at max σ (2008)
+crisis,10,0.05,min_daily,lower,-0.2813820758453232,min,0.014,0.0,-0.09489531391604517,False,False,V4  start at max σ (2008)
+crisis,10,0.05,max_daily,upper,0.4258324109325982,max,0.9987,0.0,0.09667403531467975,False,False,V4  start at max σ (2008)
+crisis,10,0.05,n_lower_q,lower,7.0,max,0.9992,0.0055,2.0,False,False,V4  start at max σ (2008)
+crisis,10,0.05,run_lower_q,lower,3.0,max,0.9726,0.0841,1.0,False,False,V4  start at max σ (2008)
+crisis,10,0.05,n_upper_q,upper,7.0,max,0.999,0.0069,3.0,False,False,V4  start at max σ (2008)
+crisis,10,0.05,run_upper_q,upper,3.0,max,0.9653,0.0958,1.0,False,False,V4  start at max σ (2008)
+crisis,10,0.05,n_below_hist_min,lower,3.0,max,1.0,0.0001,0.0,False,False,V4  start at max σ (2008)
+crisis,10,0.05,n_above_hist_max,upper,4.0,max,1.0,0.0,0.0,False,False,V4  start at max σ (2008)
+crisis,10,0.05,acf1_sq,vol,0.4738888716474202,max,0.9683,0.0,-0.1443341318025031,False,False,V4  start at max σ (2008)
+crisis,5,0.01,R_H,lower,-0.5035652886492158,min,0.0025,0.0,0.004805028516059159,False,True,V4  start at max σ (2008)
+crisis,5,0.01,MDD,lower,0.5035652886492158,max,0.9968,0.0,0.09616957965746786,False,True,V4  start at max σ (2008)
+crisis,5,0.01,R_H,upper,0.6834226306679503,max,0.9999,0.0,0.004805028516059159,False,True,V4  start at max σ (2008)
+crisis,5,0.01,MRU,upper,0.6988049042798042,max,0.9997,0.0,0.09904851158204869,False,True,V4  start at max σ (2008)
+crisis,5,0.01,min_daily,lower,-0.2813820758453232,min,0.006,0.0,-0.07044274200234993,False,False,V4  start at max σ (2008)
+crisis,5,0.01,max_daily,upper,0.4258324109325982,max,0.9995,0.0,0.07169529840472896,False,False,V4  start at max σ (2008)
+crisis,5,0.01,n_lower_q,lower,4.0,max,0.9998,0.0026,1.0,False,False,V4  start at max σ (2008)
+crisis,5,0.01,run_lower_q,lower,3.0,max,0.999,0.0076,1.0,False,False,V4  start at max σ (2008)
+crisis,5,0.01,n_upper_q,upper,4.0,max,1.0,0.0036,1.0,False,False,V4  start at max σ (2008)
+crisis,5,0.01,run_upper_q,upper,3.0,max,0.9987,0.0117,1.0,False,False,V4  start at max σ (2008)
+crisis,5,0.01,n_below_hist_min,lower,2.0,max,1.0,0.0005,0.0,False,False,V4  start at max σ (2008)
+crisis,5,0.01,n_above_hist_max,upper,3.0,max,1.0,0.0001,0.0,False,False,V4  start at max σ (2008)
+crisis,5,0.01,acf1_sq,vol,0.992008377163739,max,0.9974,0.0,-0.31684806354026174,False,False,V4  start at max σ (2008)
+crisis,5,0.05,R_H,lower,-0.5035652886492158,min,0.0025,0.0,0.004805028516059159,False,True,V4  start at max σ (2008)
+crisis,5,0.05,MDD,lower,0.5035652886492158,max,0.9968,0.0,0.09616957965746786,False,True,V4  start at max σ (2008)
+crisis,5,0.05,R_H,upper,0.6834226306679503,max,0.9999,0.0,0.004805028516059159,False,True,V4  start at max σ (2008)
+crisis,5,0.05,MRU,upper,0.6988049042798042,max,0.9997,0.0,0.09904851158204869,False,True,V4  start at max σ (2008)
+crisis,5,0.05,min_daily,lower,-0.2813820758453232,min,0.006,0.0,-0.07044274200234993,False,False,V4  start at max σ (2008)
+crisis,5,0.05,max_daily,upper,0.4258324109325982,max,0.9995,0.0,0.07169529840472896,False,False,V4  start at max σ (2008)
+crisis,5,0.05,n_lower_q,lower,4.0,max,0.9982,0.0172,1.0,False,False,V4  start at max σ (2008)
+crisis,5,0.05,run_lower_q,lower,3.0,max,0.9907,0.0359,1.0,False,False,V4  start at max σ (2008)
+crisis,5,0.05,n_upper_q,upper,4.0,max,0.9974,0.0233,1.0,False,False,V4  start at max σ (2008)
+crisis,5,0.05,run_upper_q,upper,3.0,max,0.9883,0.0429,1.0,False,False,V4  start at max σ (2008)
+crisis,5,0.05,n_below_hist_min,lower,2.0,max,1.0,0.0005,0.0,False,False,V4  start at max σ (2008)
+crisis,5,0.05,n_above_hist_max,upper,3.0,max,1.0,0.0001,0.0,False,False,V4  start at max σ (2008)
+crisis,5,0.05,acf1_sq,vol,0.992008377163739,max,0.9974,0.0,-0.31684806354026174,False,False,V4  start at max σ (2008)
+robust,20,0.01,R_H,lower,-0.2506350342742042,min,0.1833,0.0,0.011018933942558758,True,True,V4  start at max σ (2008)
+robust,20,0.01,MDD,lower,0.2650774208828921,max,0.5353,0.0,0.25110734113861377,True,True,V4  start at max σ (2008)
+robust,20,0.01,R_H,upper,0.3037711248013143,max,0.848,0.0,0.011018933942558758,True,True,V4  start at max σ (2008)
+robust,20,0.01,MRU,upper,0.32514869029195814,max,0.6469,0.0,0.2627349019625598,True,True,V4  start at max σ (2008)
+robust,20,0.01,min_daily,lower,-0.1277708753009948,min,0.427,0.0,-0.11792925729678241,True,False,V4  start at max σ (2008)
+robust,20,0.01,max_daily,upper,0.0821409872876361,max,0.173,0.0,0.11821147952321054,True,False,V4  start at max σ (2008)
+robust,20,0.01,n_lower_q,lower,4.0,max,0.8473,0.1487,3.0,True,False,V4  start at max σ (2008)
+robust,20,0.01,run_lower_q,lower,2.0,max,0.9478,0.2275,1.0,True,False,V4  start at max σ (2008)
+robust,20,0.01,n_upper_q,upper,5.0,max,0.9066,0.0944,3.0,True,False,V4  start at max σ (2008)
+robust,20,0.01,run_upper_q,upper,2.0,max,0.9394,0.252,1.0,True,False,V4  start at max σ (2008)
+robust,20,0.01,n_below_hist_min,lower,0.0,max,0.9206,0.9206,0.0,True,False,V4  start at max σ (2008)
+robust,20,0.01,n_above_hist_max,upper,0.0,max,0.7838,0.7838,0.0,True,False,V4  start at max σ (2008)
+robust,20,0.01,acf1_sq,vol,0.8260240057709594,max,0.9998,0.0,-0.07699451975419855,False,False,V4  start at max σ (2008)
+robust,20,0.05,R_H,lower,-0.2506350342742042,min,0.1833,0.0,0.011018933942558758,True,True,V4  start at max σ (2008)
+robust,20,0.05,MDD,lower,0.2650774208828921,max,0.5353,0.0,0.25110734113861377,True,True,V4  start at max σ (2008)
+robust,20,0.05,R_H,upper,0.3037711248013143,max,0.848,0.0,0.011018933942558758,True,True,V4  start at max σ (2008)
+robust,20,0.05,MRU,upper,0.32514869029195814,max,0.6469,0.0,0.2627349019625598,True,True,V4  start at max σ (2008)
+robust,20,0.05,min_daily,lower,-0.1277708753009948,min,0.427,0.0,-0.11792925729678241,True,False,V4  start at max σ (2008)
+robust,20,0.05,max_daily,upper,0.0821409872876361,max,0.173,0.0,0.11821147952321054,True,False,V4  start at max σ (2008)
+robust,20,0.05,n_lower_q,lower,5.0,max,0.6025,0.1922,5.0,True,False,V4  start at max σ (2008)
+robust,20,0.05,run_lower_q,lower,2.0,max,0.7859,0.424,2.0,True,False,V4  start at max σ (2008)
+robust,20,0.05,n_upper_q,upper,6.0,max,0.707,0.1757,5.0,True,False,V4  start at max σ (2008)
+robust,20,0.05,run_upper_q,upper,3.0,max,0.9324,0.1851,2.0,True,False,V4  start at max σ (2008)
+robust,20,0.05,n_below_hist_min,lower,0.0,max,0.9206,0.9206,0.0,True,False,V4  start at max σ (2008)
+robust,20,0.05,n_above_hist_max,upper,0.0,max,0.7838,0.7838,0.0,True,False,V4  start at max σ (2008)
+robust,20,0.05,acf1_sq,vol,0.8260240057709594,max,0.9998,0.0,-0.07699451975419855,False,False,V4  start at max σ (2008)
+robust,10,0.01,R_H,lower,-0.21146189372862387,min,0.1511,0.0,0.005059029361813145,True,True,V4  start at max σ (2008)
+robust,10,0.01,MDD,lower,0.2650774208828921,max,0.7788,0.0,0.16241257461853914,True,True,V4  start at max σ (2008)
+robust,10,0.01,R_H,upper,0.294390602263771,max,0.9165,0.0,0.005059029361813145,True,True,V4  start at max σ (2008)
+robust,10,0.01,MRU,upper,0.29906986429748583,max,0.8224,0.0,0.16793435323266362,True,True,V4  start at max σ (2008)
+robust,10,0.01,min_daily,lower,-0.1277708753009948,min,0.2655,0.0,-0.09489531391604517,True,False,V4  start at max σ (2008)
+robust,10,0.01,max_daily,upper,0.0821409872876361,max,0.3668,0.0,0.09667403531467975,True,False,V4  start at max σ (2008)
+robust,10,0.01,n_lower_q,lower,2.0,max,0.8347,0.2416,1.0,True,False,V4  start at max σ (2008)
+robust,10,0.01,run_lower_q,lower,2.0,max,0.9772,0.1307,1.0,True,False,V4  start at max σ (2008)
+robust,10,0.01,n_upper_q,upper,3.0,max,0.9334,0.1315,1.0,True,False,V4  start at max σ (2008)
+robust,10,0.01,run_upper_q,upper,2.0,max,0.9723,0.1552,1.0,True,False,V4  start at max σ (2008)
+robust,10,0.01,n_below_hist_min,lower,0.0,max,0.9564,0.9564,0.0,True,False,V4  start at max σ (2008)
+robust,10,0.01,n_above_hist_max,upper,0.0,max,0.8688,0.8688,0.0,True,False,V4  start at max σ (2008)
+robust,10,0.01,acf1_sq,vol,0.8589054900890769,max,0.9983,0.0,-0.1443341318025031,False,False,V4  start at max σ (2008)
+robust,10,0.05,R_H,lower,-0.21146189372862387,min,0.1511,0.0,0.005059029361813145,True,True,V4  start at max σ (2008)
+robust,10,0.05,MDD,lower,0.2650774208828921,max,0.7788,0.0,0.16241257461853914,True,True,V4  start at max σ (2008)
+robust,10,0.05,R_H,upper,0.294390602263771,max,0.9165,0.0,0.005059029361813145,True,True,V4  start at max σ (2008)
+robust,10,0.05,MRU,upper,0.29906986429748583,max,0.8224,0.0,0.16793435323266362,True,True,V4  start at max σ (2008)
+robust,10,0.05,min_daily,lower,-0.1277708753009948,min,0.2655,0.0,-0.09489531391604517,True,False,V4  start at max σ (2008)
+robust,10,0.05,max_daily,upper,0.0821409872876361,max,0.3668,0.0,0.09667403531467975,True,False,V4  start at max σ (2008)
+robust,10,0.05,n_lower_q,lower,3.0,max,0.7517,0.251,2.0,True,False,V4  start at max σ (2008)
+robust,10,0.05,run_lower_q,lower,2.0,max,0.8885,0.3059,1.0,True,False,V4  start at max σ (2008)
+robust,10,0.05,n_upper_q,upper,4.0,max,0.8798,0.1702,3.0,True,False,V4  start at max σ (2008)
+robust,10,0.05,run_upper_q,upper,3.0,max,0.9653,0.0958,1.0,False,False,V4  start at max σ (2008)
+robust,10,0.05,n_below_hist_min,lower,0.0,max,0.9564,0.9564,0.0,False,False,V4  start at max σ (2008)
+robust,10,0.05,n_above_hist_max,upper,0.0,max,0.8688,0.8688,0.0,True,False,V4  start at max σ (2008)
+robust,10,0.05,acf1_sq,vol,0.8589054900890769,max,0.9983,0.0,-0.1443341318025031,False,False,V4  start at max σ (2008)
+robust,5,0.01,R_H,lower,-0.24866046828643906,min,0.0507,0.0,0.004805028516059159,True,True,V4  start at max σ (2008)
+robust,5,0.01,MDD,lower,0.24866046828643906,max,0.9164,0.0,0.09616957965746786,True,True,V4  start at max σ (2008)
+robust,5,0.01,R_H,upper,0.2333012112512075,max,0.9342,0.0,0.004805028516059159,True,True,V4  start at max σ (2008)
+robust,5,0.01,MRU,upper,0.2333012112512075,max,0.8934,0.0,0.09904851158204869,True,True,V4  start at max σ (2008)
+robust,5,0.01,min_daily,lower,-0.1277708753009948,min,0.1491,0.0,-0.07044274200234993,True,False,V4  start at max σ (2008)
+robust,5,0.01,max_daily,upper,0.0821409872876361,max,0.5881,0.0,0.07169529840472896,True,False,V4  start at max σ (2008)
+robust,5,0.01,n_lower_q,lower,2.0,max,0.9728,0.1266,1.0,True,False,V4  start at max σ (2008)
+robust,5,0.01,run_lower_q,lower,2.0,max,0.9914,0.0649,1.0,False,False,V4  start at max σ (2008)
+robust,5,0.01,n_upper_q,upper,3.0,max,0.9964,0.0297,1.0,False,False,V4  start at max σ (2008)
+robust,5,0.01,run_upper_q,upper,2.0,max,0.987,0.0776,1.0,True,False,V4  start at max σ (2008)
+robust,5,0.01,n_below_hist_min,lower,0.0,max,0.978,0.978,0.0,True,False,V4  start at max σ (2008)
+robust,5,0.01,n_above_hist_max,upper,0.0,max,0.9327,0.9327,0.0,True,False,V4  start at max σ (2008)
+robust,5,0.01,acf1_sq,vol,0.9974578405579096,max,0.9989,0.0,-0.31684806354026174,False,False,V4  start at max σ (2008)
+robust,5,0.05,R_H,lower,-0.24866046828643906,min,0.0507,0.0,0.004805028516059159,True,True,V4  start at max σ (2008)
+robust,5,0.05,MDD,lower,0.24866046828643906,max,0.9164,0.0,0.09616957965746786,True,True,V4  start at max σ (2008)
+robust,5,0.05,R_H,upper,0.2333012112512075,max,0.9342,0.0,0.004805028516059159,True,True,V4  start at max σ (2008)
+robust,5,0.05,MRU,upper,0.2333012112512075,max,0.8934,0.0,0.09904851158204869,True,True,V4  start at max σ (2008)
+robust,5,0.05,min_daily,lower,-0.1277708753009948,min,0.1491,0.0,-0.07044274200234993,True,False,V4  start at max σ (2008)
+robust,5,0.05,max_daily,upper,0.0821409872876361,max,0.5881,0.0,0.07169529840472896,True,False,V4  start at max σ (2008)
+robust,5,0.05,n_lower_q,lower,3.0,max,0.981,0.0998,1.0,False,False,V4  start at max σ (2008)
+robust,5,0.05,run_lower_q,lower,2.0,max,0.9548,0.1721,1.0,False,False,V4  start at max σ (2008)
+robust,5,0.05,n_upper_q,upper,4.0,max,0.9974,0.0233,1.0,False,False,V4  start at max σ (2008)
+robust,5,0.05,run_upper_q,upper,3.0,max,0.9883,0.0429,1.0,False,False,V4  start at max σ (2008)
+robust,5,0.05,n_below_hist_min,lower,0.0,max,0.978,0.978,0.0,False,False,V4  start at max σ (2008)
+robust,5,0.05,n_above_hist_max,upper,0.0,max,0.9327,0.9327,0.0,True,False,V4  start at max σ (2008)
+robust,5,0.05,acf1_sq,vol,0.9974578405579096,max,0.9989,0.0,-0.31684806354026174,False,False,V4  start at max σ (2008)
+crisis,20,0.01,R_H,lower,-1.1992809637719102,min,0.0013,0.0,0.011831086623200204,False,True,V5  + parameter uncertainty
+crisis,20,0.01,MDD,lower,1.2097010474210221,max,0.9967,0.0,0.09650653721502717,False,True,V5  + parameter uncertainty
+crisis,20,0.01,R_H,upper,1.2878929887458925,max,0.9989,0.0,0.011831086623200204,False,True,V5  + parameter uncertainty
+crisis,20,0.01,MRU,upper,1.2878929887458925,max,0.9969,0.0,0.10729435250760767,False,True,V5  + parameter uncertainty
+crisis,20,0.01,min_daily,lower,-0.2813820758453232,min,0.0083,0.0,-0.045997388754648635,False,False,V5  + parameter uncertainty
+crisis,20,0.01,max_daily,upper,0.4258324109325982,max,0.9954,0.0,0.047307822565543306,False,False,V5  + parameter uncertainty
+crisis,20,0.01,n_lower_q,lower,11.0,max,0.9996,0.0005,0.0,False,False,V5  + parameter uncertainty
+crisis,20,0.01,run_lower_q,lower,3.0,max,0.9979,0.0051,0.0,False,False,V5  + parameter uncertainty
+crisis,20,0.01,n_upper_q,upper,9.0,max,0.9979,0.0009,0.0,False,False,V5  + parameter uncertainty
+crisis,20,0.01,run_upper_q,upper,3.0,max,0.9976,0.0052,0.0,False,False,V5  + parameter uncertainty
+crisis,20,0.01,n_below_hist_min,lower,4.0,max,0.9973,0.0008,0.0,False,False,V5  + parameter uncertainty
+crisis,20,0.01,n_above_hist_max,upper,4.0,max,0.996,0.0012,0.0,False,False,V5  + parameter uncertainty
+crisis,20,0.01,acf1_sq,vol,0.3019710661879472,max,0.9446,0.0,-0.0757227289693786,True,False,V5  + parameter uncertainty
+crisis,20,0.05,R_H,lower,-1.1992809637719102,min,0.0013,0.0,0.011831086623200204,False,True,V5  + parameter uncertainty
+crisis,20,0.05,MDD,lower,1.2097010474210221,max,0.9967,0.0,0.09650653721502717,False,True,V5  + parameter uncertainty
+crisis,20,0.05,R_H,upper,1.2878929887458925,max,0.9989,0.0,0.011831086623200204,False,True,V5  + parameter uncertainty
+crisis,20,0.05,MRU,upper,1.2878929887458925,max,0.9969,0.0,0.10729435250760767,False,True,V5  + parameter uncertainty
+crisis,20,0.05,min_daily,lower,-0.2813820758453232,min,0.0083,0.0,-0.045997388754648635,False,False,V5  + parameter uncertainty
+crisis,20,0.05,max_daily,upper,0.4258324109325982,max,0.9954,0.0,0.047307822565543306,False,False,V5  + parameter uncertainty
+crisis,20,0.05,n_lower_q,lower,12.0,max,0.9998,0.0009,1.0,False,False,V5  + parameter uncertainty
+crisis,20,0.05,run_lower_q,lower,3.0,max,0.9934,0.0213,1.0,False,False,V5  + parameter uncertainty
+crisis,20,0.05,n_upper_q,upper,12.0,max,0.9994,0.0005,1.0,False,False,V5  + parameter uncertainty
+crisis,20,0.05,run_upper_q,upper,3.0,max,0.9918,0.0268,1.0,False,False,V5  + parameter uncertainty
+crisis,20,0.05,n_below_hist_min,lower,4.0,max,0.9973,0.0008,0.0,False,False,V5  + parameter uncertainty
+crisis,20,0.05,n_above_hist_max,upper,4.0,max,0.996,0.0012,0.0,False,False,V5  + parameter uncertainty
+crisis,20,0.05,acf1_sq,vol,0.3019710661879472,max,0.9446,0.0,-0.0757227289693786,True,False,V5  + parameter uncertainty
+crisis,10,0.01,R_H,lower,-0.8260069609847254,min,0.0017,0.0,0.00690717553767674,False,True,V5  + parameter uncertainty
+crisis,10,0.01,MDD,lower,0.8260069609847254,max,0.9968,0.0,0.06186757035851855,False,True,V5  + parameter uncertainty
+crisis,10,0.01,R_H,upper,1.0139448617962232,max,0.9992,0.0,0.00690717553767674,False,True,V5  + parameter uncertainty
+crisis,10,0.01,MRU,upper,1.0139448617962232,max,0.9978,0.0,0.06764349560098831,False,True,V5  + parameter uncertainty
+crisis,10,0.01,min_daily,lower,-0.2813820758453232,min,0.0064,0.0,-0.03655938590003999,False,False,V5  + parameter uncertainty
+crisis,10,0.01,max_daily,upper,0.4258324109325982,max,0.9967,0.0,0.03807125493949502,False,False,V5  + parameter uncertainty
+crisis,10,0.01,n_lower_q,lower,7.0,max,0.9999,0.0005,0.0,False,False,V5  + parameter uncertainty
+crisis,10,0.01,run_lower_q,lower,3.0,max,0.9987,0.0032,0.0,False,False,V5  + parameter uncertainty
+crisis,10,0.01,n_upper_q,upper,5.0,max,0.9986,0.002,0.0,False,False,V5  + parameter uncertainty
+crisis,10,0.01,run_upper_q,upper,3.0,max,0.9986,0.0025,0.0,False,False,V5  + parameter uncertainty
+crisis,10,0.01,n_below_hist_min,lower,3.0,max,0.9986,0.001,0.0,False,False,V5  + parameter uncertainty
+crisis,10,0.01,n_above_hist_max,upper,4.0,max,0.999,0.0006,0.0,False,False,V5  + parameter uncertainty
+crisis,10,0.01,acf1_sq,vol,0.4738888716474202,max,0.9653,0.0,-0.14681509969511758,True,False,V5  + parameter uncertainty
+crisis,10,0.05,R_H,lower,-0.8260069609847254,min,0.0017,0.0,0.00690717553767674,False,True,V5  + parameter uncertainty
+crisis,10,0.05,MDD,lower,0.8260069609847254,max,0.9968,0.0,0.06186757035851855,False,True,V5  + parameter uncertainty
+crisis,10,0.05,R_H,upper,1.0139448617962232,max,0.9992,0.0,0.00690717553767674,False,True,V5  + parameter uncertainty
+crisis,10,0.05,MRU,upper,1.0139448617962232,max,0.9978,0.0,0.06764349560098831,False,True,V5  + parameter uncertainty
+crisis,10,0.05,min_daily,lower,-0.2813820758453232,min,0.0064,0.0,-0.03655938590003999,False,False,V5  + parameter uncertainty
+crisis,10,0.05,max_daily,upper,0.4258324109325982,max,0.9967,0.0,0.03807125493949502,False,False,V5  + parameter uncertainty
+crisis,10,0.05,n_lower_q,lower,7.0,max,0.9997,0.0015,0.0,False,False,V5  + parameter uncertainty
+crisis,10,0.05,run_lower_q,lower,3.0,max,0.9962,0.0101,0.0,False,False,V5  + parameter uncertainty
+crisis,10,0.05,n_upper_q,upper,7.0,max,0.9998,0.001,1.0,False,False,V5  + parameter uncertainty
+crisis,10,0.05,run_upper_q,upper,3.0,max,0.9964,0.0121,1.0,False,False,V5  + parameter uncertainty
+crisis,10,0.05,n_below_hist_min,lower,3.0,max,0.9986,0.001,0.0,False,False,V5  + parameter uncertainty
+crisis,10,0.05,n_above_hist_max,upper,4.0,max,0.999,0.0006,0.0,False,False,V5  + parameter uncertainty
+crisis,10,0.05,acf1_sq,vol,0.4738888716474202,max,0.9653,0.0,-0.14681509969511758,False,False,V5  + parameter uncertainty
+crisis,5,0.01,R_H,lower,-0.5035652886492158,min,0.0021,0.0,0.003991769569834255,False,True,V5  + parameter uncertainty
+crisis,5,0.01,MDD,lower,0.5035652886492158,max,0.9969,0.0,0.03597804389131032,False,True,V5  + parameter uncertainty
+crisis,5,0.01,R_H,upper,0.6834226306679503,max,0.9993,0.0,0.003991769569834255,False,True,V5  + parameter uncertainty
+crisis,5,0.01,MRU,upper,0.6988049042798042,max,0.9986,0.0,0.03955666588473722,False,True,V5  + parameter uncertainty
+crisis,5,0.01,min_daily,lower,-0.2813820758453232,min,0.0046,0.0,-0.02656396801110645,False,False,V5  + parameter uncertainty
+crisis,5,0.01,max_daily,upper,0.4258324109325982,max,0.9979,0.0,0.028283047132279325,False,False,V5  + parameter uncertainty
+crisis,5,0.01,n_lower_q,lower,4.0,max,0.9998,0.0008,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.01,run_lower_q,lower,3.0,max,0.9992,0.0009,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.01,n_upper_q,upper,4.0,max,1.0,0.0008,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.01,run_upper_q,upper,3.0,max,0.9995,0.0009,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.01,n_below_hist_min,lower,2.0,max,0.9996,0.0021,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.01,n_above_hist_max,upper,3.0,max,1.0,0.0005,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.01,acf1_sq,vol,0.992008377163739,max,0.9971,0.0,-0.31898955889889374,False,False,V5  + parameter uncertainty
+crisis,5,0.05,R_H,lower,-0.5035652886492158,min,0.0021,0.0,0.003991769569834255,False,True,V5  + parameter uncertainty
+crisis,5,0.05,MDD,lower,0.5035652886492158,max,0.9969,0.0,0.03597804389131032,False,True,V5  + parameter uncertainty
+crisis,5,0.05,R_H,upper,0.6834226306679503,max,0.9993,0.0,0.003991769569834255,False,True,V5  + parameter uncertainty
+crisis,5,0.05,MRU,upper,0.6988049042798042,max,0.9986,0.0,0.03955666588473722,False,True,V5  + parameter uncertainty
+crisis,5,0.05,min_daily,lower,-0.2813820758453232,min,0.0046,0.0,-0.02656396801110645,False,False,V5  + parameter uncertainty
+crisis,5,0.05,max_daily,upper,0.4258324109325982,max,0.9979,0.0,0.028283047132279325,False,False,V5  + parameter uncertainty
+crisis,5,0.05,n_lower_q,lower,4.0,max,0.9996,0.0019,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.05,run_lower_q,lower,3.0,max,0.9986,0.0032,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.05,n_upper_q,upper,4.0,max,0.9997,0.002,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.05,run_upper_q,upper,3.0,max,0.9991,0.0054,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.05,n_below_hist_min,lower,2.0,max,0.9996,0.0021,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.05,n_above_hist_max,upper,3.0,max,1.0,0.0005,0.0,False,False,V5  + parameter uncertainty
+crisis,5,0.05,acf1_sq,vol,0.992008377163739,max,0.9971,0.0,-0.31898955889889374,False,False,V5  + parameter uncertainty
+robust,20,0.01,R_H,lower,-0.2506350342742042,min,0.0297,0.0,0.011831086623200204,True,True,V5  + parameter uncertainty
+robust,20,0.01,MDD,lower,0.2650774208828921,max,0.9322,0.0,0.09650653721502717,True,True,V5  + parameter uncertainty
+robust,20,0.01,R_H,upper,0.3037711248013143,max,0.9792,0.0,0.011831086623200204,True,True,V5  + parameter uncertainty
+robust,20,0.01,MRU,upper,0.32514869029195814,max,0.9572,0.0,0.10729435250760767,True,True,V5  + parameter uncertainty
+robust,20,0.01,min_daily,lower,-0.1277708753009948,min,0.0417,0.0,-0.045997388754648635,True,False,V5  + parameter uncertainty
+robust,20,0.01,max_daily,upper,0.0821409872876361,max,0.8536,0.0,0.047307822565543306,True,False,V5  + parameter uncertainty
+robust,20,0.01,n_lower_q,lower,4.0,max,0.9839,0.0106,0.0,True,False,V5  + parameter uncertainty
+robust,20,0.01,run_lower_q,lower,2.0,max,0.9928,0.0219,0.0,False,False,V5  + parameter uncertainty
+robust,20,0.01,n_upper_q,upper,5.0,max,0.9881,0.0063,0.0,True,False,V5  + parameter uncertainty
+robust,20,0.01,run_upper_q,upper,2.0,max,0.9924,0.0265,0.0,False,False,V5  + parameter uncertainty
+robust,20,0.01,n_below_hist_min,lower,0.0,max,0.9866,0.9866,0.0,True,False,V5  + parameter uncertainty
+robust,20,0.01,n_above_hist_max,upper,0.0,max,0.975,0.975,0.0,True,False,V5  + parameter uncertainty
+robust,20,0.01,acf1_sq,vol,0.8260240057709594,max,1.0,0.0,-0.0757227289693786,False,False,V5  + parameter uncertainty
+robust,20,0.05,R_H,lower,-0.2506350342742042,min,0.0297,0.0,0.011831086623200204,False,True,V5  + parameter uncertainty
+robust,20,0.05,MDD,lower,0.2650774208828921,max,0.9322,0.0,0.09650653721502717,True,True,V5  + parameter uncertainty
+robust,20,0.05,R_H,upper,0.3037711248013143,max,0.9792,0.0,0.011831086623200204,False,True,V5  + parameter uncertainty
+robust,20,0.05,MRU,upper,0.32514869029195814,max,0.9572,0.0,0.10729435250760767,False,True,V5  + parameter uncertainty
+robust,20,0.05,min_daily,lower,-0.1277708753009948,min,0.0417,0.0,-0.045997388754648635,False,False,V5  + parameter uncertainty
+robust,20,0.05,max_daily,upper,0.0821409872876361,max,0.8536,0.0,0.047307822565543306,True,False,V5  + parameter uncertainty
+robust,20,0.05,n_lower_q,lower,5.0,max,0.9634,0.0262,1.0,False,False,V5  + parameter uncertainty
+robust,20,0.05,run_lower_q,lower,2.0,max,0.9721,0.093,1.0,False,False,V5  + parameter uncertainty
+robust,20,0.05,n_upper_q,upper,6.0,max,0.9743,0.0207,1.0,False,False,V5  + parameter uncertainty
+robust,20,0.05,run_upper_q,upper,3.0,max,0.9918,0.0268,1.0,False,False,V5  + parameter uncertainty
+robust,20,0.05,n_below_hist_min,lower,0.0,max,0.9866,0.9866,0.0,False,False,V5  + parameter uncertainty
+robust,20,0.05,n_above_hist_max,upper,0.0,max,0.975,0.975,0.0,False,False,V5  + parameter uncertainty
+robust,20,0.05,acf1_sq,vol,0.8260240057709594,max,1.0,0.0,-0.0757227289693786,False,False,V5  + parameter uncertainty
+robust,10,0.01,R_H,lower,-0.21146189372862387,min,0.0212,0.0,0.00690717553767674,True,True,V5  + parameter uncertainty
+robust,10,0.01,MDD,lower,0.2650774208828921,max,0.9742,0.0,0.06186757035851855,True,True,V5  + parameter uncertainty
+robust,10,0.01,R_H,upper,0.294390602263771,max,0.9911,0.0,0.00690717553767674,False,True,V5  + parameter uncertainty
+robust,10,0.01,MRU,upper,0.29906986429748583,max,0.9818,0.0,0.06764349560098831,True,True,V5  + parameter uncertainty
+robust,10,0.01,min_daily,lower,-0.1277708753009948,min,0.0277,0.0,-0.03655938590003999,True,False,V5  + parameter uncertainty
+robust,10,0.01,max_daily,upper,0.0821409872876361,max,0.906,0.0,0.03807125493949502,True,False,V5  + parameter uncertainty
+robust,10,0.01,n_lower_q,lower,2.0,max,0.9837,0.0253,0.0,True,False,V5  + parameter uncertainty
+robust,10,0.01,run_lower_q,lower,2.0,max,0.9955,0.0129,0.0,False,False,V5  + parameter uncertainty
+robust,10,0.01,n_upper_q,upper,3.0,max,0.9918,0.0086,0.0,False,False,V5  + parameter uncertainty
+robust,10,0.01,run_upper_q,upper,2.0,max,0.9961,0.0147,0.0,False,False,V5  + parameter uncertainty
+robust,10,0.01,n_below_hist_min,lower,0.0,max,0.9904,0.9904,0.0,False,False,V5  + parameter uncertainty
+robust,10,0.01,n_above_hist_max,upper,0.0,max,0.984,0.984,0.0,True,False,V5  + parameter uncertainty
+robust,10,0.01,acf1_sq,vol,0.8589054900890769,max,0.998,0.0,-0.14681509969511758,False,False,V5  + parameter uncertainty
+robust,10,0.05,R_H,lower,-0.21146189372862387,min,0.0212,0.0,0.00690717553767674,False,True,V5  + parameter uncertainty
+robust,10,0.05,MDD,lower,0.2650774208828921,max,0.9742,0.0,0.06186757035851855,False,True,V5  + parameter uncertainty
+robust,10,0.05,R_H,upper,0.294390602263771,max,0.9911,0.0,0.00690717553767674,False,True,V5  + parameter uncertainty
+robust,10,0.05,MRU,upper,0.29906986429748583,max,0.9818,0.0,0.06764349560098831,False,True,V5  + parameter uncertainty
+robust,10,0.05,min_daily,lower,-0.1277708753009948,min,0.0277,0.0,-0.03655938590003999,False,False,V5  + parameter uncertainty
+robust,10,0.05,max_daily,upper,0.0821409872876361,max,0.906,0.0,0.03807125493949502,True,False,V5  + parameter uncertainty
+robust,10,0.05,n_lower_q,lower,3.0,max,0.9742,0.0425,0.0,False,False,V5  + parameter uncertainty
+robust,10,0.05,run_lower_q,lower,2.0,max,0.9861,0.0527,0.0,False,False,V5  + parameter uncertainty
+robust,10,0.05,n_upper_q,upper,4.0,max,0.9874,0.0203,1.0,False,False,V5  + parameter uncertainty
+robust,10,0.05,run_upper_q,upper,3.0,max,0.9964,0.0121,1.0,False,False,V5  + parameter uncertainty
+robust,10,0.05,n_below_hist_min,lower,0.0,max,0.9904,0.9904,0.0,False,False,V5  + parameter uncertainty
+robust,10,0.05,n_above_hist_max,upper,0.0,max,0.984,0.984,0.0,False,False,V5  + parameter uncertainty
+robust,10,0.05,acf1_sq,vol,0.8589054900890769,max,0.998,0.0,-0.14681509969511758,False,False,V5  + parameter uncertainty
+robust,5,0.01,R_H,lower,-0.24866046828643906,min,0.0067,0.0,0.003991769569834255,False,True,V5  + parameter uncertainty
+robust,5,0.01,MDD,lower,0.24866046828643906,max,0.9885,0.0,0.03597804389131032,True,True,V5  + parameter uncertainty
+robust,5,0.01,R_H,upper,0.2333012112512075,max,0.9936,0.0,0.003991769569834255,False,True,V5  + parameter uncertainty
+robust,5,0.01,MRU,upper,0.2333012112512075,max,0.9878,0.0,0.03955666588473722,True,True,V5  + parameter uncertainty
+robust,5,0.01,min_daily,lower,-0.1277708753009948,min,0.0197,0.0,-0.02656396801110645,True,False,V5  + parameter uncertainty
+robust,5,0.01,max_daily,upper,0.0821409872876361,max,0.9446,0.0,0.028283047132279325,True,False,V5  + parameter uncertainty
+robust,5,0.01,n_lower_q,lower,2.0,max,0.9953,0.0126,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.01,run_lower_q,lower,2.0,max,0.9983,0.0071,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.01,n_upper_q,upper,3.0,max,0.9992,0.0033,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.01,run_upper_q,upper,2.0,max,0.9986,0.0078,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.01,n_below_hist_min,lower,0.0,max,0.9935,0.9935,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.01,n_above_hist_max,upper,0.0,max,0.9897,0.9897,0.0,True,False,V5  + parameter uncertainty
+robust,5,0.01,acf1_sq,vol,0.9974578405579096,max,0.999,0.0,-0.31898955889889374,False,False,V5  + parameter uncertainty
+robust,5,0.05,R_H,lower,-0.24866046828643906,min,0.0067,0.0,0.003991769569834255,False,True,V5  + parameter uncertainty
+robust,5,0.05,MDD,lower,0.24866046828643906,max,0.9885,0.0,0.03597804389131032,False,True,V5  + parameter uncertainty
+robust,5,0.05,R_H,upper,0.2333012112512075,max,0.9936,0.0,0.003991769569834255,False,True,V5  + parameter uncertainty
+robust,5,0.05,MRU,upper,0.2333012112512075,max,0.9878,0.0,0.03955666588473722,False,True,V5  + parameter uncertainty
+robust,5,0.05,min_daily,lower,-0.1277708753009948,min,0.0197,0.0,-0.02656396801110645,False,False,V5  + parameter uncertainty
+robust,5,0.05,max_daily,upper,0.0821409872876361,max,0.9446,0.0,0.028283047132279325,True,False,V5  + parameter uncertainty
+robust,5,0.05,n_lower_q,lower,3.0,max,0.9977,0.0121,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.05,run_lower_q,lower,2.0,max,0.9954,0.0284,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.05,n_upper_q,upper,4.0,max,0.9997,0.002,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.05,run_upper_q,upper,3.0,max,0.9991,0.0054,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.05,n_below_hist_min,lower,0.0,max,0.9935,0.9935,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.05,n_above_hist_max,upper,0.0,max,0.9897,0.9897,0.0,False,False,V5  + parameter uncertainty
+robust,5,0.05,acf1_sq,vol,0.9974578405579096,max,0.999,0.0,-0.31898955889889374,False,False,V5  + parameter uncertainty

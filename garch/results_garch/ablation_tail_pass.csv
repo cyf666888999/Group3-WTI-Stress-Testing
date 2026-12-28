@@ -1,0 +1,73 @@
+period,H,p,n_windows,lower_tail_pass,upper_tail_pass,both_tails_pass,variant,crps,crps_le_hs,success
+crisis,20,0.01,45,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+crisis,20,0.05,45,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+crisis,10,0.01,65,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+crisis,10,0.05,65,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+crisis,5,0.01,75,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+crisis,5,0.05,75,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+robust,20,0.01,1229,True,True,True,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+robust,20,0.05,1229,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+robust,10,0.01,1239,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+robust,10,0.05,1239,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+robust,5,0.01,1244,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+robust,5,0.05,1244,False,False,False,V0  GARCH-t (benchmark),0.012397545946993339,False,False
+crisis,20,0.01,45,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+crisis,20,0.05,45,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+crisis,10,0.01,65,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+crisis,10,0.05,65,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+crisis,5,0.01,75,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+crisis,5,0.05,75,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+robust,20,0.01,1229,True,True,True,V1  GARCH-Normal,0.012741347343110181,False,False
+robust,20,0.05,1229,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+robust,10,0.01,1239,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+robust,10,0.05,1239,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+robust,5,0.01,1244,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+robust,5,0.05,1244,False,False,False,V1  GARCH-Normal,0.012741347343110181,False,False
+crisis,20,0.01,45,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+crisis,20,0.05,45,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+crisis,10,0.01,65,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+crisis,10,0.05,65,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+crisis,5,0.01,75,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+crisis,5,0.05,75,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+robust,20,0.01,1229,True,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+robust,20,0.05,1229,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+robust,10,0.01,1239,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+robust,10,0.05,1239,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+robust,5,0.01,1244,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+robust,5,0.05,1244,False,False,False,V2  GJR-GARCH-t,0.012343786768151632,True,False
+crisis,20,0.01,45,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+crisis,20,0.05,45,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+crisis,10,0.01,65,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+crisis,10,0.05,65,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+crisis,5,0.01,75,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+crisis,5,0.05,75,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+robust,20,0.01,1229,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+robust,20,0.05,1229,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+robust,10,0.01,1239,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+robust,10,0.05,1239,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+robust,5,0.01,1244,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+robust,5,0.05,1244,False,False,False,V3  start at 28 Feb 2020 σ,0.012345397872510006,False,False
+crisis,20,0.01,45,False,False,False,V4  start at max σ (2008),0.01738882513720972,False,False
+crisis,20,0.05,45,False,False,False,V4  start at max σ (2008),0.01738882513720972,False,False
+crisis,10,0.01,65,False,False,False,V4  start at max σ (2008),0.01738882513720972,False,False
+crisis,10,0.05,65,False,False,False,V4  start at max σ (2008),0.01738882513720972,False,False
+crisis,5,0.01,75,False,False,False,V4  start at max σ (2008),0.01738882513720972,False,False
+crisis,5,0.05,75,False,False,False,V4  start at max σ (2008),0.01738882513720972,False,False
+robust,20,0.01,1229,True,True,True,V4  start at max σ (2008),0.01738882513720972,False,False
+robust,20,0.05,1229,True,True,True,V4  start at max σ (2008),0.01738882513720972,False,False
+robust,10,0.01,1239,True,True,True,V4  start at max σ (2008),0.01738882513720972,False,False
+robust,10,0.05,1239,True,True,True,V4  start at max σ (2008),0.01738882513720972,False,False
+robust,5,0.01,1244,True,True,True,V4  start at max σ (2008),0.01738882513720972,False,False
+robust,5,0.05,1244,True,True,True,V4  start at max σ (2008),0.01738882513720972,False,False
+crisis,20,0.01,45,False,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False
+crisis,20,0.05,45,False,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False
+crisis,10,0.01,65,False,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False
+crisis,10,0.05,65,False,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False
+crisis,5,0.01,75,False,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False
+crisis,5,0.05,75,False,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False
+robust,20,0.01,1229,True,True,True,V5  + parameter uncertainty,0.012483040794326697,False,False
+robust,20,0.05,1229,False,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False
+robust,10,0.01,1239,True,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False
+robust,10,0.05,1239,False,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False
+robust,5,0.01,1244,False,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False
+robust,5,0.05,1244,False,False,False,V5  + parameter uncertainty,0.012483040794326697,False,False

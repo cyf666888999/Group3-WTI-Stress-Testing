@@ -1,0 +1,7 @@
+# Versions used to produce the results in results_garch/ (Google Colab, Python 3.13.18, CPU only)
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+matplotlib==3.10.0
+arch==9.0.0
+statsmodels==0.15.0
