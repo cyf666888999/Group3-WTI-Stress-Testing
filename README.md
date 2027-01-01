@@ -13,7 +13,7 @@ We compare four models, from simple to complex, on the same data and with the sa
 | [`hs/`](hs/) | Historical Simulation (HS) | Benchmark 1 | Yufei Cheng |
 | [`markov_chain/`](markov_chain/) | Markov chain regime model (calm, normal, turbulent states) | Benchmark 2 | Kaan Kurtkaya |
 | [`garch/`](garch/) | GARCH(1,1) with Student-t innovations | Benchmark 3 | Yihuan Wu |
-| [`tail_gan/`](tail_gan/) | Tail-GAN with a joint VaR–ES loss | Proposed model | Jingkun Yu |
+| [`TailGAN/`](TailGAN/) | Tail-GAN with a joint VaR–ES loss | Proposed model | Jingkun Yu |
 
 Each folder is self-contained: it has its own README, `requirements.txt`, input data and saved outputs, and can be
 run on its own.
@@ -27,7 +27,7 @@ Group3-WTI-Stress-Testing/
 ├── hs/                  Historical Simulation + shared data pipeline (prepare_wti_data.py, wti_eval.py)
 ├── markov_chain/        Markov chain regime model (Jupyter notebook)
 ├── garch/               GARCH(1,1)-t
-└── tail_gan/            Tail-GAN
+└── TailGAN/             Tail-GAN (Jupyter notebook, stored fits)
 ```
 
 ## Data
@@ -88,7 +88,7 @@ Then follow the README in each folder:
 | HS | `cd hs`, `pip install -r requirements.txt`, then the four commands in [`hs/README.md`](hs/README.md) | a few seconds |
 | Markov chain | `cd markov_chain`, `pip install -r requirements.txt`, then run the notebook (see [`markov_chain/README.md`](markov_chain/README.md)) | about 10 seconds |
 | GARCH(1,1) | `cd garch`, `pip install -r requirements.txt`, then `python garch_benchmark.py` (see [`garch/README.md`](garch/README.md)) | under one minute |
-| Tail-GAN | see [`tail_gan/README.md`](tail_gan/README.md) | *to be added* |
+| Tail-GAN | `cd TailGAN`, `pip install -r requirements.txt`, then run `TailGAN.ipynb` (see [`TailGAN/README.md`](TailGAN/README.md)) | 1–2 minutes from the stored fits; about 1–2.5 hours to retrain everything |
 
 The folders were run with slightly different library versions, so the safest way is to install each folder's own
 `requirements.txt` in a separate virtual environment. The top-level `requirements.txt` lists every library used by
@@ -101,7 +101,7 @@ any folder, without fixed versions.
 | Table B1, Tables B2–B5, Figures B1–B2 | `hs/` |
 | Tables B6–B11, Figures B3–B5 | `markov_chain/` |
 | Tables B12–B15, Figures B6–B8 | `garch/` |
-| Tables B16–B17, B19–B21, Figures B9–B10 | `tail_gan/` |
+| Tables B16–B17, B19–B21, Figures B9–B10 | `TailGAN/` |
 | Table B18 (comparison) | values taken from the four folders |
 
 Each folder's README lists which output file produces which table or figure.
@@ -113,7 +113,7 @@ Each folder's README lists which output file produces which table or figure.
 | HS | 2026 |
 | Markov chain | 12345 |
 | GARCH(1,1) | 2026 (2027 for the parameter-uncertainty variant) |
-| Tail-GAN | 0–4 (five runs) |
+| Tail-GAN | 0–4 (five final runs); 0–2 for tuning |
 
 ## Team
 

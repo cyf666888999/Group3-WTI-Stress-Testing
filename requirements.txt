@@ -12,4 +12,5 @@ nbconvert
 jupyterlab
 arch              # garch/: GARCH estimation
 statsmodels       # garch/: Ljung-Box test
-# tail_gan/: to be added
+torch             # TailGAN/: the GAN
+jinja2            # TailGAN/: shows the notebook's tables
