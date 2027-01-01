@@ -1,0 +1,4 @@
+﻿Variant,lr_G,iterations,Crisis: seeds passing,Crisis u (min R_20),"2021-2025 both tails, H = 20 / 10",CRPS mean (range),Daily sd,20-day sd,1% lower VaR (H = 20)
+"Main (VaR-ES, daily+multi)",3e-05,1000,0 of 5,0.0000 to 0.0013,4 / 4 of 5,0.01245 (0.01236 to 0.01261),0.018 to 0.022,0.124 to 0.304,0.668
+Standard GAN loss,1e-05,1000,0 of 5,0.0000,0 / 0 of 5,0.01278 (0.01250 to 0.01311),0.012 to 0.029,0.015 to 0.106,0.114
+Stage 2 strategies only,3e-05,1000,0 of 5,0.0000,1 / 0 of 5,0.01473 (0.01396 to 0.01567),0.003 to 0.008,0.053 to 0.158,0.277

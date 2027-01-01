@@ -1,0 +1,2 @@
+﻿Model,Crisis u_k,Crisis: seeds passing,2021-2025: both tails pass,Simulated min R_20,Simulated max R_20,1% VaR lower / upper (mean),CRPS mean (range),Seeds that succeed
+Tail-GAN (5 seeds),0.0000 to 0.0013 / 0.9989 to 1.0000 / 0.9997 to 1.0000 / 0.9997 to 1.0000,0 of 5,4 of 5,-1.66 to -0.38,0.72 to 1.63,0.668 / 0.624,0.01245 (0.01236 to 0.01261),0 of 5

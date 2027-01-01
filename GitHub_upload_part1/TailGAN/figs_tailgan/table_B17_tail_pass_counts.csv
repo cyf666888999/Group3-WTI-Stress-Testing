@@ -1,0 +1,13 @@
+﻿period,H,p,Windows,lower tail passes,upper tail passes,both tails pass
+crisis window,20,0.01,45,0,0,0
+crisis window,20,0.05,45,0,0,0
+crisis window,10,0.01,65,0,0,0
+crisis window,10,0.05,65,0,0,0
+crisis window,5,0.01,75,0,0,0
+crisis window,5,0.05,75,0,0,0
+2021-2025,20,0.01,1229,4,5,4
+2021-2025,20,0.05,1229,4,4,4
+2021-2025,10,0.01,1239,4,4,4
+2021-2025,10,0.05,1239,3,1,1
+2021-2025,5,0.01,1244,1,1,0
+2021-2025,5,0.05,1244,0,0,0
